@@ -2,6 +2,8 @@ Redux is a widely-used library for maintaining state in JavaScript applications.
 
 The following diagram shows the Redux data flow model.
 
+[[https://github.com/dls-controls/cs-web-proto/blob/diagrams/diagrams/Redux.svg|alt=Redux]]
+
 The components:
 
 * state is contained in the **store**. This is a global source of truth of the application state, and makes it easy to reason about the state of the application
