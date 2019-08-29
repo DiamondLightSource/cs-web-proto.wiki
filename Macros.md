@@ -1,4 +1,4 @@
-In the terminology of EPICS user interfaces, **macros** are simple string substitutions. At runtime a dictionary from macro name to value is available; any PV that contains a macro key should be replaced by one using the value:
+In the terminology of EPICS user interfaces, **macros** are simple string substitutions. At runtime a dictionary from macro name to value is available; any PV that contains a macro key should be replaced by one using the value.
 
 If the dictionary is:
 
