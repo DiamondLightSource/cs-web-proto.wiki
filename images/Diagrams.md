@@ -1,4 +1,4 @@
-I created these diagrams using https://draw.io.
+I created the diagrams in this wiki using https://draw.io.
 
 These are committed to the Github wiki repo inside the images/ directory.
 They can then be used from within the wiki as follows:
