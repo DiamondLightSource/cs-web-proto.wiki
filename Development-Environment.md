@@ -1,9 +1,7 @@
-# Development Environment
-
 This page describes the development environment being used at Diamond Light Source to work on web projects.
 Therefore, some details may need to be changed depending on the sytem setup you are using.
 
-## node.js
+# node.js
 
 Te develop complicated web apps, you will need a server which allows installation and use of web packages developed locally and by third parties.
 [Node](https://nodejs.org/en/) is one of the most popular runtime environments as it is built with Javascript and is entirely free.
@@ -34,7 +32,7 @@ npm install
 npm start
 ```
 
-## Debugging in Firefox
+# Debugging in Firefox
 
 Here are extensions you may wish to add to Firefox to make it easier to debug during development:
 
@@ -44,12 +42,12 @@ Here are extensions you may wish to add to Firefox to make it easier to debug du
 - Browser Console - https://developer.mozilla.org/en-US/docs/Tools/Browser_Console
 - Remote Debugging - https://www.jetbrains.com/help/webstorm/debugging-javascript-in-firefox.html
 
-## VSCode setup
+# VSCode setup
 
 [VSCode](https://code.visualstudio.com/) is a free IDE developed by Microsoft which has become very popular for web development.
 It also has a number of useful extensions which make life a bit easier and will be discussed shortly.
 
-### Installation
+## Installation
 
 From the [downloads page](https://code.visualstudio.com/#alt-downloads) you can download the VSCode binary as a .ar.gz file and extract this to /scratch or a similar local directory you have installation rights over.
 
@@ -59,7 +57,7 @@ You should then be able to start VSCode with:
 /scratch/VSCode-linux-x64/bin/code
 ```
 
-### Extensions
+## Extensions
 
 If you have had to put VSCode in a /scratch type directory, you will also need to take some steps to install your extensions properly.
 
@@ -78,7 +76,7 @@ Here are the extensions we have installed in our VSCode installations:
   - We also found it useful to automatically perform formatting on save, set this in the preferences by going to **File > Preferences > Settings** and search for _editor format_ then tick the box entitled _editor: Format On Save_
 - [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest) - testing framework which is used in many React projects including cs-web-proto
 
-## Continuous Integration
+# Continuous Integration
 
 Our project uses bot [Travis] and [Coveralls] on pushes to evalues commits based on tests and coverage.
 Travis will fail if there are any linting errors in JS or TypeScript files or if any of the unit tests fail.
