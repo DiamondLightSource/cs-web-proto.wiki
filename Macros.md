@@ -30,3 +30,19 @@ This may be achieved as follows:
 * when a subscription request for an unresolved PV is received, the middleware uses the macro map to resolve the PV name and create the subscription
 * the component uses the unresolved name to get the resolved name from the store
   * it then retrieves the data for the resolved PV name from the store
+
+## The macro hierarchy
+
+The above refers to global macros. However, the real situation is a little more complicated. In practice there are different scopes of macros:
+
+* global macros
+* macros defined at launch of the screen (or container widget)
+* macros hard-coded into the screen
+
+Priority increases as you descend the list.
+
+What this means is that each widget has its own effective macros, determined by merging the macros appropriately at load time.
+
+We can pass the widget's macros as well as the unresolved PV name in the subscribe message, but now the resolved PV may be different per widget. We'd need an object in the store: widget -> unresolved pv -> resolved pv.
+
+This leads to needing a unique ID per widget. It also appears that we need that for unsubscribing from PVs.
