@@ -1,40 +1,42 @@
 This page describes the development environment being used at Diamond Light Source to work on web projects.
-Therefore, some details may need to be changed depending on the sytem setup you are using.
+Therefore, some details may need to be changed depending on the system setup you are using.
 
-# node.js and NPM
+# NPM
 
-[Node](https://nodejs.org/en/) is one of the most popular server runtime environments as it is built with Javascript and is entirely free. Node Package Manager (npm) is a mechanism for installing libraries both for client and server code and is used by cs-web-proto.
+Node Package Manager (npm) is a tool for installing javascript libraries, for use both in the browser or within [Node](https://nodejs.org/en/). Node is the most popular javascript serverside runtime environments and is entirely free. 
 
 ## Manual installation
 
 Download the right version for your system here: https://nodejs.org/en/download/
 
-It may be necessary to extract the binary into /scratch or a similar local folder you have installation rights over.
-In this case, you will also have to manually add the node commands to your path, or add an alias to use the full path each time.
+It may be necessary to extract the binary into /scratch or a similar local folder you have access rights to.
+If so, you will also have to manually add the node binaries to your path, or add an alias to full path for each binary you want to use.
 
-If installed in scratch, add the commands to your path like this:
+If installed in `/scratch`, you can add commands to your `$PATH` like so:
 
 ```bash
 PATH="$PATH:/scratch/node-v10.16.1-linux-x64/bin/"
 ```
 
-## Debian-based systems
+You will probably want to add this to your `bashrc` file.
+
+## Installing Debian-based systems
 
 ```
 apt install npm
 ```
 
-This brings node in as a dependency.
+This brings `node` in as a dependency.
 
 ## Using npm
 
-You can then install packages to your node installation with:
+You can then install packages to a local repository like so:
 
 ```bash
 npm install package-name
 ```
 
-For example, clone the cs-web-proto this wiki is linked to, install the packages it requires and run an instance:
+You can use this to set up `cs-web-proto` like so: cloning the cs-web-proto repository associated with this page, install the packages it requires and start the webserver:
 
 ```bash
 git clone https://github.com/dls-controls/cs-web-proto.git
@@ -45,7 +47,7 @@ npm start
 
 # Debugging in Firefox
 
-Here are extensions you may wish to add to Firefox to make it easier to debug during development:
+Here are some extensions you may wish to add to Firefox to make it easier to debug during development:
 
 - React Developer Tools: https://addons.mozilla.org/en-US/firefox/addon/react-devtools/
   - If you are using an older version of Firefox, it may be necessary to install this extension beforehand: https://addons.mozilla.org/en-US/firefox/addon/disabled-add-on-fix-57-60/
