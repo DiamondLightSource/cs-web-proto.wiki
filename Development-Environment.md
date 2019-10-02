@@ -85,20 +85,23 @@ You should now be able to use the extensions tab (accessible via Ctrl+Shift+X) i
 
 Here are the extensions we have installed in our VSCode installations:
 
-- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - formats your JS code for you to keep it looking nice and readable, used fairly widely and useful for collaboration
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - formats your Javascript in a standard way, improving readability and avoiding unnecessarily differences between files. This is used fairly widely and useful for collaboration
   - We also found it useful to automatically perform formatting on save, set this in the preferences by going to **File > Preferences > Settings** and search for _editor format_ then tick the box entitled _editor: Format On Save_
 - [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest) - testing framework which is used in many React projects including cs-web-proto
 
 # Continuous Integration
 
-Our project uses bot [Travis] and [Coveralls] on pushes to evalues commits based on tests and coverage.
-Travis will fail if there are any linting errors in JS or TypeScript files or if any of the unit tests fail.
-You can test this locally with:
+cs-web-proto uses the github plugins [Travis](https://github.com/marketplace/travis-ci) and [Coveralls](https://coveralls.io/) on pushes to validate commits on push. This is used as a prerequisite for merging.
+
+Travis will fail if there are any linting errors in JS or TypeScript files, or if any of the unit tests fail.
+The tests can be performed locally with:
 
 ```bash
 npm run lint
 npm run test
 ```
+
+# Unit tests
 
 Coveralls provides an approximate measure of how much of the code was run from unit tests, although it is far from a perfect metric.
 If you are contributing, please try to add some unit tests for the changes you make and fix any linting errors or testing errors.
