@@ -81,7 +81,7 @@ cd /scratch/VSCode-linux-x64
 mkdir data
 ```
 
-You should now be able to use the extensions tab in VSCode to install extensions.
+You should now be able to use the extensions tab (accessible via Ctrl+Shift+X) in VSCode to install extensions.
 
 Here are the extensions we have installed in our VSCode installations:
 
