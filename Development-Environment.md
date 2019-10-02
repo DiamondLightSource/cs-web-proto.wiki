@@ -3,7 +3,7 @@ Therefore, some details may need to be changed depending on the system setup you
 
 # NPM
 
-Node Package Manager (npm) is a tool for installing javascript libraries, for use both in the browser or within [Node](https://nodejs.org/en/). Node is the most popular javascript serverside runtime environments and is entirely free. 
+Node Package Manager (npm) is a tool for installing javascript libraries, for use both in the browser or within [Node](https://nodejs.org/en/). Node is the most popular javascript server-side runtime environments and is entirely free. 
 
 ## Manual installation
 
