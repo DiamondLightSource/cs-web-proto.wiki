@@ -1,9 +1,9 @@
 This page describes the development environment being used at Diamond Light Source to work on web projects.
 Therefore, some details may need to be changed depending on the system setup you are using.
 
-# NPM
+# NPM and Node
 
-Node Package Manager (npm) is a tool for installing javascript libraries, for use both in the browser or within [Node](https://nodejs.org/en/). Node is the most popular javascript server-side runtime environments and is entirely free. 
+Node Package Manager (**npm**) is a tool for installing javascript libraries, for use both in the browser or within [Node](https://nodejs.org/en/). Node is the most popular javascript server-side runtime environments and is entirely free. `cs-web-proto` uses node to serve a web page.
 
 ## Manual installation
 
