@@ -1,5 +1,5 @@
 This page describes the development environment being used at Diamond Light Source to work on web projects.
-Therefore, some details may need to be changed depending on the system setup you are using.
+Depending on your computer's settings, some details may need to be changed.
 
 # NPM and Node
 
