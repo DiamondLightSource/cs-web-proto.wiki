@@ -62,7 +62,7 @@ It also has a number of useful extensions which make life a bit easier and will 
 
 ## Installation
 
-From the [downloads page](https://code.visualstudio.com/#alt-downloads) you can download the VSCode binary as a .ar.gz file and extract this to /scratch or a similar local directory you have installation rights over.
+From the [downloads page](https://code.visualstudio.com/#alt-downloads) you can download the VSCode binary as a `.tar.gz` file and extract this to `/scratch` or a similar local directory you have installation rights over.
 
 You should then be able to start VSCode with:
 
