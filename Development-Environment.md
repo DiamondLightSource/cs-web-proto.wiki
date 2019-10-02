@@ -1,10 +1,11 @@
 This page describes the development environment being used at Diamond Light Source to work on web projects.
 Therefore, some details may need to be changed depending on the sytem setup you are using.
 
-# node.js
+# node.js and NPM
 
-Te develop complicated web apps, you will need a server which allows installation and use of web packages developed locally and by third parties.
-[Node](https://nodejs.org/en/) is one of the most popular runtime environments as it is built with Javascript and is entirely free.
+[Node](https://nodejs.org/en/) is one of the most popular server runtime environments as it is built with Javascript and is entirely free. Node Package Manager (npm) is a mechanism for installing libraries both for client and server code and is used by cs-web-proto.
+
+## Manual installation
 
 Download the right version for your system here: https://nodejs.org/en/download/
 
@@ -16,6 +17,16 @@ If installed in scratch, add the commands to your path like this:
 ```bash
 PATH="$PATH:/scratch/node-v10.16.1-linux-x64/bin/"
 ```
+
+## Debian-based systems
+
+```
+apt install npm
+```
+
+This brings node in as a dependency.
+
+## Using npm
 
 You can then install packages to your node installation with:
 
