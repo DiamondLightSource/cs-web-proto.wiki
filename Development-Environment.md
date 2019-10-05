@@ -108,7 +108,7 @@ If you are contributing, please try to add some unit tests for the changes you m
 
 # Simulating a control system
 
-For local testing, it can be convenient to [[simulate a control system]].
+For local testing, it can be convenient to [[simulate a control system| Simulating a control system]].
 
 
 
