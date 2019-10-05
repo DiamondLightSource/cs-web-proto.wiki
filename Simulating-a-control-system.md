@@ -6,6 +6,14 @@ This has various benefits:
 * It allows one to test extreme states of the control system.
 * It allows one to test setting values that one would not want to in a control system.
 
+# A high level design doc.
+
+The control system simulation consists of:
+
+* A component run within the browser that provides updates to process variables
+* A DSL that defines those process variables that should be simulates
+* A DSL that defines how process variables should be updated.
+
 # Related reading
 
 Epics provides a [process variable introspection interface](http://epics-pvdata.sourceforge.net/docbuild/pvDataJava/tip/documentation/pvDataJava.html#introspection_interfaces) it might make sense to copy this.
