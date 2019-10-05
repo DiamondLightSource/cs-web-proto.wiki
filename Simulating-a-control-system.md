@@ -13,6 +13,7 @@ The control system simulation consists of:
 * A component run within the browser that provides updates to process variables
 * A DSL that defines those process variables that should be simulates
 * A DSL that defines how process variables should be updated.
+* A mechanism whereby these DSLs can be specified.
 
 # Related reading
 
