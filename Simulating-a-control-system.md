@@ -15,9 +15,13 @@ The control system simulation consists of:
 * A DSL that defines how process variables should be updated.
 * A mechanism whereby these DSLs can be specified.
 
+## Possible values
+
+The types that are used in the cs-web-proto repo are _VTypes_, which are an implementation of EPICS _normative types_ (see the [[wiki page|Normative Types]]). This implementation is copied from Java: part of the epicsCoreJava repo [here](https://github.com/epics-base/epicsCoreJava/tree/master/epics-vtype).
+
 # Related reading
 
-Epics provides a [process variable introspection interface](http://epics-pvdata.sourceforge.net/docbuild/pvDataJava/tip/documentation/pvDataJava.html#introspection_interfaces) it might make sense to copy this.
+Epics 7 provides a [process variable introspection interface](http://epics-pvdata.sourceforge.net/docbuild/pvDataJava/tip/documentation/pvDataJava.html#introspection_interfaces) it might make sense to copy this.
 
 # Beyond scope
 
