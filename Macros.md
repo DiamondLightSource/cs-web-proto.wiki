@@ -14,17 +14,34 @@ We need to have dynamically-updating macros so that a PV in a display may change
 
 An additional requirement: if a component registers its interest in an unresolved PV name (such as `PREFIX:${MACRO1}`, at runtime it should have access to the resolved PV name(`PREFIX:SUFFIX`) as well as the updates associated with that PV. This is so that the user can see what PV is actually being displayed.
 
+### Properties as macros
+
+In Phoebus, the value of any property (e.g. `x: 200`) may be used in any other property of type string. If you try `text: $(text)` you will get a warning of a recursive definition. This is overridden by any macros defined by other means.
+
+### Special macros
+
+CS-Studio provides three special macros:
+
+* `$(DID)` - display ID
+* `$(LCID)` - linking container ID (apparently not in Phoebus)
+* `$(DNAME)` - display name
+
+These can't be overridden by any other macros.
+
 ## The macro hierarchy
 
 The above refers to global macros. However, the real situation is a little more complicated. In practice there are different scopes of macros:
 
+* values of properties on that widget (e.g. `pv_name`)
 * global macros
 * macros defined at launch of the screen (or container widget)
 * macros hard-coded into the screen
+* special macros `$(DID)` `$(DNAME)` and `$(LCID)`
 
 Priority increases as you descend the list.
 
 What this means is that each widget has its own effective macros, determined by merging the macros appropriately at load time.
+
 
 ## Implementation
 
@@ -45,3 +62,5 @@ The initial implementation is as follows:
 * an additional property `rawPvName` is added to props
 
 This logic is in the `macroWrapper` higher-order component.
+
+###
