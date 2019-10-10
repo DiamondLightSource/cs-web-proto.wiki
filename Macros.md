@@ -28,6 +28,14 @@ CS-Studio provides three special macros:
 
 These can't be overridden by any other macros.
 
+### Changing the values of macros
+
+EDM has a special button (Menu Mux) that allows setting macros based on a choice. It actually uses different things called 'symbols' but they are substituted into strings in the same way as macros.
+
+It has an even more special button (Menu Mux PV) that allows setting the symbols to the value of a PV.
+
+Both of these capabilities are desirable, but probably not by the same mechanism.
+
 ## The macro hierarchy
 
 The above refers to global macros. However, the real situation is a little more complicated. In practice there are different scopes of macros:
