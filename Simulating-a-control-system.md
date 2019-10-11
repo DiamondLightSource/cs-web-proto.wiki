@@ -35,6 +35,8 @@ When a component requests a PV with a prefix `sim://` and a suffix which is unde
 
 There is similarly a use for 'local' PVs with a `loc://` prefix. These are different but could also be supported. They cache a value supplied by the UI and update the store when it changes.
 
+These are supported by CS-Studio and Phoebus so we have an existing definition to work with.
+
 # Related reading
 
 Epics 7 provides a [process variable introspection interface](http://epics-pvdata.sourceforge.net/docbuild/pvDataJava/tip/documentation/pvDataJava.html#introspection_interfaces) it might make sense to copy this.
