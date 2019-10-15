@@ -20,7 +20,7 @@ PATH="$PATH:/scratch/node-v10.16.1-linux-x64/bin/"
 
 You will probably want to add this to your `bashrc` file.
 
-## Installing Debian-based systems
+## Installing on Debian-based systems
 
 ```
 apt install npm
@@ -43,6 +43,26 @@ git clone https://github.com/dls-controls/cs-web-proto.git
 cd cs-web-proto
 npm install
 npm start
+```
+
+# Testing
+
+To run the tests in 'watch' mode, where any changes trigger a test run:
+
+```
+npm test
+```
+
+To run all tests once:
+
+```
+npm test -- --watchAll=false
+```
+
+To run all tests once with a coverage report:
+
+```
+npm test -- --watchAll=false --coverage
 ```
 
 # Debugging in Firefox
