@@ -121,7 +121,7 @@ npm run lint
 npm run test
 ```
 
-# Development
+## Coverage and Coveralls
 
 Coveralls provides an approximate measure of how much of the code was run from unit tests, although it is far from a perfect metric.
 If you are contributing, please try to add some unit tests for the changes you make and fix any linting errors or testing errors.
