@@ -1,0 +1,13 @@
+There are a variety of existing applications of varying similarity to cs-web-proto.
+
+### React Automation Studio
+
+[React Automation Studio](https://github.com/wduckitt/React-Automation-Studio) is developed by wduckitt at a lab in South Africa. It has some fairly advanced features, but the server code is pretty basic Python and the JavaScript code is a bit untidy.
+
+### Display Builder Web Runtime
+
+[Display Builder Web Runtime](https://github.com/kasemir/dbwr) is Kay Kasemir's web view for the Phoebus Display Builder. It is not built using especially modern JavaScript, does not include write capability and only handles absolute layouts.
+
+### WEDM
+
+Web EDM is a way of rendering EDM screens directly on the web. It doesn't support writing PVs and isn't necessarily very easy to generalise.
