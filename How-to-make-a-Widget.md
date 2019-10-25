@@ -133,7 +133,7 @@ Creating stateless components is a good step towards testability.
 We are using [Jest] and [Enzyme] to test our components and testing takes place on any push with Travis CI.
 You can also perform testing yourself with `npm run test`. Press **a** to run all available tests and **u** to update a snapshot if it changed in a way you were expecting and it needs to be updated. The snapshot file should also be committed.
 
-Many of our components already have tests so you can observe what we have done. Tests should be included with the filename *component.test.tsx*.
+Many of our components already have tests so you can observe what we have done. Tests should be included with the filename *component.test.tsx*
 
 # Prop Types
 Examples are given in Typescript but the aim is to develop the project using [prop-types](https://reactjs.org/docs/typechecking-with-proptypes.html) which will make it fully interoperable with standard Javascript components.
