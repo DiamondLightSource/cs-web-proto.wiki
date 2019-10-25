@@ -10,7 +10,7 @@ There are a variety of existing applications of varying similarity to cs-web-pro
 
 ### Fermilab
 
-A developer from Fermilab gave a presentation at ICALEPCS 2019 (code WEDPR04) discussing very relevant topics, but I have not found a repo and I am not sure what their control system is.
+A developer from Fermilab gave a presentation at ICALEPCS 2019 (code WEDPR04) discussing very relevant topics. I emailed Rich Neswold and he said that they are also at the prototyping stage. Their control system uses ACNET as a network protocol, but their new Proton Source facility will use EPICS.
 
 ### WEDM
 
