@@ -1,7 +1,5 @@
 This page describes how to create widgets for use in CS-Web-Proto, taking advantage of the work we have done to provide a base interface and connection to PVs.
 
-
-
 # Functional Components
 
 We recommend using functional components. This a style for writing React components in which functions return JSX Elements. It encourages stateless components which can be easily tested and have clear links between input and output. This also makes components easier to test and [compose](https://reactjs.org/docs/composition-vs-inheritance.html).
@@ -85,11 +83,11 @@ Include the extra information which is handled by Widget when you instantiate yo
 Great! The process is very similar but there are a few things to be aware of.
 
 PV components may use the following props to get information about the PV they are connected to:
-- pvName - get a string with the name of the PV
-- rawPvName - string ofthe  PV name before any macro substitution took place
-- connected - boolean on whether or not the PV has been connected to
-- value - VType with latest PV data
-- readonly - bool on if the PV is readonly to the client
+- *pvName* - get a string with the name of the PV
+- *rawPvName* - string ofthe  PV name before any macro substitution took place
+- *connected* - boolean on whether or not the PV has been connected to
+- *value* - VType with latest PV data
+- *readonly* - bool on if the PV is readonly to the client
 
 You may use any number of these props when defining your component. If you don't need any of them you might be better off with a standard Widget (see above).
 
@@ -123,6 +121,10 @@ When instantiating your PVWidget, you only need to supply the pvName parameter a
 ```typescript
 <MyPVWidget pvName={"loc://pv1"} containerStyling={{position: "relative"}} />
 ```
+
+# Adding my widget from JSON
+
+The component which converts JSON into a screen **fromJson**. It maintains a dictionary of text: widgets. To add your widget, import your widget into this file and add it to the dictionary with a useful name.
 
 # Prop Types
 Examples are given in Typescript but the aim is to develop the project using [prop-types](https://reactjs.org/docs/typechecking-with-proptypes.html) which will make it fully interoperable with standard Javascript components.
