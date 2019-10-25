@@ -126,5 +126,14 @@ When instantiating your PVWidget, you only need to supply the pvName parameter a
 
 The component which converts JSON into a screen **fromJson**. It maintains a dictionary of text: widgets. To add your widget, import your widget into this file and add it to the dictionary with a useful name.
 
+# Testing
+
+Whether you are creating a Widget from scratch or making a small change to an existing Widget, testing is important.
+Creating stateless components is a good step towards testability.
+We are using [Jest] and [Enzyme] to test our components and testing takes place on any push with Travis CI.
+You can also perform testing yourself with `npm run test`. Press **a** to run all available tests and **u** to update a snapshot if it changed in a way you were expecting and it needs to be updated. The snapshot file should also be committed.
+
+Many of our components already have tests so you can observe what we have done. Tests should be included with the filename *component.test.tsx*.
+
 # Prop Types
 Examples are given in Typescript but the aim is to develop the project using [prop-types](https://reactjs.org/docs/typechecking-with-proptypes.html) which will make it fully interoperable with standard Javascript components.
