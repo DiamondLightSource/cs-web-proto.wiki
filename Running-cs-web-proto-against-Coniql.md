@@ -3,7 +3,6 @@ Coniql (Github)[https://github.com/dls-controls/coniql]) is a prototype server t
 ## Set up Coniql
 
 * Clone the `coniql` repo from the Github link above
-* Check out the `minor-changes` branch
 * Run `pipenv run python -m coniql.server`
 
 This will provide `sim://` PVs only. To enable PVAccess PVs:
