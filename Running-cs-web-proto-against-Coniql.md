@@ -1,4 +1,4 @@
-Coniql (Github)[https://github.com/dls-controls/coniql]) is a prototype server that converts control system data (currently from PVAccess) into a GraphQL protocol that can be understood by cs-web-proto if it uses the Coniql plugin.
+Coniql ([Github](https://github.com/dls-controls/coniql)) is a prototype server that converts control system data (currently from PVAccess) into a GraphQL protocol that can be understood by cs-web-proto if it uses the Coniql plugin.
 
 ## Set up Coniql
 
