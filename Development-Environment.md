@@ -113,18 +113,25 @@ Here are the extensions we have installed in our VSCode installations:
 
 cs-web-proto uses the github plugins [Travis](https://github.com/marketplace/travis-ci) and [Coveralls](https://coveralls.io/) on pushes to validate commits on push. This is used as a prerequisite for merging.
 
-Travis will fail if there are any linting errors in JS or TypeScript files, or if any of the unit tests fail.
+Travis will fail if there are any linting errors in JS or TypeScript files, if any of the unit tests fail or if there are any typescript errors.
 The tests can be performed locally with:
 
 ```bash
 npm run lint
 npm run test
+npx tsc
 ```
 
 ## Coverage and Coveralls
 
 Coveralls provides an approximate measure of how much of the code was run from unit tests, although it is far from a perfect metric.
 If you are contributing, please try to add some unit tests for the changes you make and fix any linting errors or testing errors.
+
+To run all the tests and generate a coverage report locally:
+
+```bash
+npm test -- --watchAll=false --coverage
+```
 
 # Simulating a control system
 
