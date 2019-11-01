@@ -93,7 +93,7 @@ const MyWidgetProps = {
 }
 ```
 
-Now combine your component with the Widget by including it with the basewidget prop and adding your new PropType:
+Now combine your component with the Widget by including it with the baseWidget prop and inferring your new PropType:
 
 ```typescript
 const MyWidget = (
