@@ -39,6 +39,7 @@ The next step is to actually write your component. At this step, combine your ad
 
 ```typescript
 import React from "react";
+import {Component} from "../Widget/widget";
 
 const MyComponent = (
     // InferProps turns your PropType into a TS type for compile time use
@@ -79,11 +80,11 @@ To turn your component into a Widget, import *Widget* and *WidgetPropType* from 
 import { Widget, WidgetPropType } from "../Widget/widget";
 ```
 
-*Widget* is a special component which provides the component you have written with information about macros, PVs, alarms, etc. when necessary.
+- *Widget* is a special component which provides the component you have written with information about macros, PVs, alarms, etc. when necessary.
 
-*WidgetPropType* is a specified PropType which ensures that the component was correctly specified at runtime.
+- *WidgetPropType* is a specified PropType which ensures that the component was correctly specified at runtime.
 
-Combine your extra props with *WidgetPropType* to provide an exact specification for your Widget at runtime. This can be done with the spread operator because they are both just normal objects:
+Combine your extra props with *WidgetPropType* to provide an exact specification for your Widget at runtime. This can be done with the spread operator because they are both just normal JS objects:
 
 ```typescript
 const MyWidgetProps = {
@@ -193,6 +194,12 @@ When instantiating your PVWidget, you only need to supply the pvName parameter a
 # Adding my widget from JSON
 
 The component which converts JSON into a screen **fromJson**. It maintains a dictionary of text: widgets. To add your widget, import your widget into this file and add it to the dictionary with a useful name.
+
+# At Runtime
+
+At runtime, the function which turns the JSON description into Widgets on the screen will compare the provided parameters against the PropType for the widget. It will raise an error if an incorrect type is applied, if a required prop is not provided or if unexpected properties are provided. This will cause an error widget to be displayed on the screen (it should be relatively obvious).
+
+To get more information, open your browser console (`Ctrl + Shift + I` or similar) and you will see a message specifying the offending file and object. In the future this capability may be enhanced to provide greater utility.
 
 # Testing
 
