@@ -112,7 +112,7 @@ Include the extra information which is handled by Widget when you instantiate yo
 
 ```typescript
 <MyWidget 
-  text={"This is my widget!"}
+  MyProp={"This is my widget!"}
   containerStyling={{
     position: "relative",
     height: "",
@@ -131,42 +131,63 @@ Great! The process is very similar but there are a few things to be aware of.
 
 PV components may use the following props to get information about the PV they are connected to:
 - *pvName* - get a string with the name of the PV
-- *rawPvName* - string ofthe  PV name before any macro substitution took place
+- *initializingPvName* - string ofthe  PV name before any macro substitution took place
 - *connected* - boolean on whether or not the PV has been connected to
 - *value* - VType with latest PV data
 - *readonly* - bool on if the PV is readonly to the client
 
 You may use any number of these props when defining your component. If you don't need any of them you might be better off with a standard Widget (see above).
 
-Import **PVWidget** and **PVWidgetInterface** in place of the normal widget imports and merge your components interface with **PVWidgetInterface**. The PV props listed above do not need to be included in your compnent props.
+Import **PVComponent**, **PVWidget** and **PVWidgetPropType** in place of the normal widget imports then follow the instructions above as normal. If you are using an editor with auto-completion and TS integration you should be able to see all of the props available when you type `props.` and this should include your extra component props, the base component props and the PV component props listed just above.
 
-Now, combine your component with PVWidget and export it. A brief example is given below:
+A brief example of a PV Widget is given below:
 
 ```typescript
 import React from "react";
+import PropTypes from "prop-types";
+import { vtypeToString } from "../../vtypes/utils";
+import classes from "./mycomponent.module.css";
+import { PVComponent, PVWidget, PVWidgetPropType } from "../Widget/widget";
 
-import classes from "./label.module.css";
-import { PVWidget, PVWidgetInterface } from "../Widget/widget";
+const MyExtraProps = {
+  MyProp: PropTypes.oneOfType([PropTypes.string, PropTypes.number]).isRequired
+};
 
-const MyPVComponent = (props: {
-  connected: bool;
-  style?: object;
-}): JSX.Element => (
-  // Simple component to display text - defaults to black text and dark grey background
-  <div className={`Component ${classes.component}` style={props.style}>
-    {props.connected ? "Connected!" : "Not Connected"}
+export const MyPVComponent = (
+  props: PropTypes.InferProps<typeof MyExtraProps> & PVComponent
+): JSX.Element => (
+  <div className={`MyComponent ${classes.MyComponent}`} style={props.style}>
+    {props.MyProp}: {vtypeToString(props.value)}
   </div>
 );
 
+const MyWidgetProps = {
+  ...MyExtraProps,
+  ...PVWidgetPropType
+};
+
 export const MyPVWidget = (
-  props: PVWidgetInterface
-): JSX.Element => <{PVWidget baseWidget={MyPVComponent} {...props} />;
+  props: PropTypes.InferProps<typeof MyWidgetProps>
+): JSX.Element => <Widget baseWidget={MyPVComponent} {...props} />;
+
+MyPVWidget.propTypes = MyWidgetProps;
+
 ```
 
 When instantiating your PVWidget, you only need to supply the pvName parameter and the PVWidget will provide the rest of the information via some [Higher Order Components](https://reactjs.org/docs/higher-order-components.html) which are working behind the scenes:
 
 ```typescript
-<MyPVWidget pvName={"loc://pv1"} containerStyling={{position: "relative"}} />
+<MyPVWidget 
+  pvName={"loc://pv1"}
+  MyProp={"PV Value"}
+  containerStyling={{
+    position: "relative",
+    height: "",
+    width: "",
+    margin: "",
+    padding: ""
+  }}
+/>
 ```
 
 # Adding my widget from JSON
@@ -182,5 +203,6 @@ You can also perform testing yourself with `npm run test`. Press **a** to run al
 
 Many of our components already have tests so you can observe what we have done. Tests should be included with the filename *component.test.tsx*
 
-# Prop Types
-Examples are given in Typescript but the aim is to develop the project using [prop-types](https://reactjs.org/docs/typechecking-with-proptypes.html) which will make it fully interoperable with standard Javascript components.
+# Prop Types on their own
+
+The above example have combined TypeScript and PropTypes, but it may be that you just want to use PropTypes as you are more familiar with how they work. In this case, simply avoid the references to TypeScript, types, InferProps etc. You will still need to import *Widget* and *WidgetPropType* or their PV equivalents and attach some PropTypes to the widget you export. Note that for PV widgets this will make things a little difficult as the type system supporting values is complex and has not yet been ported to PropTypes. This is not a particular priority - PropTypes is good for runtime checking of widget types and TypeScript is better for all of the behind the scenes work.
