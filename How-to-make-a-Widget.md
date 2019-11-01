@@ -2,7 +2,7 @@ This page describes how to create widgets for use in CS-Web-Proto, taking advant
 
 > **NOTE**: We separate *components* from *Widgets* in this document. A *component* is a React component which can be rendered directly from its props. A *Widget* is what will actually be used by CS-Web-Proto as it has a specified interface and is part of a toolchain which makes the app work well.
 
-We have used a mixture of [**TypeScript (TS)**](https://www.typescriptlang.org) and [**PropTypes**](https://www.npmjs.com/package/prop-types) to perform checking on the props which are provided to components and Widgets. This page will talk through our practices but there is a section at the end for if you would rather use plain JavaScript (JS).
+We have used a mixture of [**TypeScript (TS)**](https://www.typescriptlang.org) and [**PropTypes**](https://www.npmjs.com/package/prop-types) to perform checking on the props which are provided to components and Widgets. This page will talk through our practices but there is a section at the end for if you would rather use [plain JavaScript (JS)](#Prop-Types-on-their-own).
 
 **TypeScript** provides compile time checking and is useful for ensuring that the internals of your component work as expected. **PropTypes** provide runtime checking and is useful for ensuring that Widget definitions in screen files are correct.
 
