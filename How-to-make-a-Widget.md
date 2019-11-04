@@ -19,9 +19,10 @@ Think about all the things which your component **needs** to render properly. Tr
 We have provided some [types](https://www.typescriptlang.org/docs/handbook/basic-types.html) for you to reduce boilerplate code:
 
 - `Component` is for components which do not use PVs
-- `PVComponent` is for components which will use PV information to render correctly.
+- `PVComponent` is for components which will use PV information to render correctly
+- `InferWidgetProps` is a function for converting PropTypes into TS
 
-Both of these types can be imported from [widget.tsx](https://github.com/dls-controls/cs-web-proto/blob/master/src/components/Widget/widget.tsx)
+All of these types can be imported from [widget.tsx](https://github.com/dls-controls/cs-web-proto/blob/master/src/components/Widget/widget.tsx)
 
 This allows you to think about the additional props which are specific to your component. These additional props should be specified with prop types:
 
@@ -39,11 +40,11 @@ The next step is to actually write your component. At this step, combine your ad
 
 ```typescript
 import React from "react";
-import {Component} from "../Widget/widget";
+import {Component, InferWidgetProps} from "../Widget/widget";
 
 const MyComponent = (
-    // InferProps turns your PropType into a TS type for compile time use
-    props: PropTypes.InferProps<typeof MyExtraProps> & Component
+    // InferWidgetProps turns your PropType into a TS type for compile time use
+    props: InferWidgetProps<typeof MyExtraProps> & Component
 ): JSX.Element =>
   // Style is available because it is specified in component
   <div style={props.style}>
@@ -64,7 +65,7 @@ You should also add a global class to your component with a simple name. This al
 import classes from "./mycomponent.module.css"
 
 const MyComponent = (
-    props: PropTypes.InferProps<typeof MyExtraProps> & Component
+    props: InferWidgetProps<typeof MyExtraProps> & Component
 ): JSX.Element =>
   <div className={`Component ${classes.component}` style={props.style}>
     {props.MyProp}
@@ -97,7 +98,7 @@ Now combine your component with the Widget by including it with the baseWidget p
 
 ```typescript
 const MyWidget = (
-  props: PropTypes.InferProps<typeof MyWidgetProps>
+  props: InferWidgetProps<typeof MyWidgetProps>
 ): JSX.Element => <Widget baseWidget={MyComponent} {...props} />;
 ```
 
