@@ -18,7 +18,7 @@ See the following pages for performance related investigations with plenty of fl
 
 This is a useful tool for determining why a component has rendered. [The documentation](https://github.com/welldone-software/why-did-you-render) is quite straight-forward.
 
-To set it up in ES6 modules:
+To set it up in `App.tsx` using ES6 modules:
 
 ```
 import whyDidYouRender from "@welldone-software/why-did-you-render";
