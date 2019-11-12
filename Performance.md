@@ -16,7 +16,16 @@ See the following pages for performance related investigations with plenty of fl
 
 ### Why Did You Render
 
-This is a useful tool for determining why a component has rendered. [The documentation](https://github.com/welldone-software/why-did-you-render) is quite straight-forward, but I had to set a particular value for the results to show up in the console:
+This is a useful tool for determining why a component has rendered. [The documentation](https://github.com/welldone-software/why-did-you-render) is quite straight-forward.
+
+To set it up in ES6 modules:
+
+```
+import whyDidYouRender from "@welldone-software/why-did-you-render";
+whyDidYouRender(React);
+```
+
+I had to set a particular setting for the results to show up in the console:
 
 ```
 PVWidget.whyDidYouRender = {
