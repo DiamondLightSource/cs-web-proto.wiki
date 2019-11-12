@@ -6,3 +6,10 @@ That paper used a Soft IOC with 500 PVs iterating from 0-99 at 10 Hz. The IOC wa
 Other resources from the paper can be found here: http://accelconf.web.cern.ch/AccelConf/ICALEPCS2013/html/sessi0n.htm (**TUMIB10**).
 
 It would be interesting to replicate this setup with EDM, CS-Studio and CS-Web-Proto, first using local PVs and then PVAccess. At a later date, CA could be used but this has not yet been implemented for CS-Web-Proto.
+
+See the following pages for performance related investigations with plenty of flame graphs and mishaps which I have been learning from:
+
+- [React Performance Primer](https://hackernoon.com/react-performance-primer-64fe623c4821)
+- [Breakdown of the available tools](https://www.debugbear.com/blog/measuring-react-app-performance)
+- [Optimizing React in practice](https://marmelab.com/blog/2017/02/06/react-is-slow-react-is-fast.html)
+- [Things which are always hard in React](https://medium.com/wix-engineering/two-mistakes-in-react-js-we-keep-doing-over-and-over-again-b1aea20fb3f0)
