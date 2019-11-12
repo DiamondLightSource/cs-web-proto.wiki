@@ -13,3 +13,13 @@ See the following pages for performance related investigations with plenty of fl
 - [Breakdown of the available tools](https://www.debugbear.com/blog/measuring-react-app-performance)
 - [Optimizing React in practice](https://marmelab.com/blog/2017/02/06/react-is-slow-react-is-fast.html)
 - [Things which are always hard in React](https://medium.com/wix-engineering/two-mistakes-in-react-js-we-keep-doing-over-and-over-again-b1aea20fb3f0)
+
+### Why Did You Render
+
+This is a useful tool for determining why a component has rendered. [The documentation](https://github.com/welldone-software/why-did-you-render) is quite straight-forward, but I had to set a particular value for the results to show up in the console:
+
+```
+PVWidget.whyDidYouRender = {
+  logOnDifferentValues: true
+};
+```
