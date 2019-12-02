@@ -15,10 +15,12 @@ See the following pages for performance related investigations with plenty of fl
 - [Things which are always hard in React](https://medium.com/wix-engineering/two-mistakes-in-react-js-we-keep-doing-over-and-over-again-b1aea20fb3f0)
 - the `about:performance` tab in Firefox gives limited information about the performance of different tabs
 
-## What is fast enough
+## What is fast enough?
 
-"wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
-"Java applications typically remain below 10% for this kind of task I think."
+If cs-web-proto is as fast as preexisting java-based tools then it can replace these tools. 
+
+* "wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
+* "Java applications typically remain below 10% for this kind of task I think." 
 
 ### Why Did You Render
 
