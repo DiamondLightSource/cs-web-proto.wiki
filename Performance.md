@@ -18,7 +18,7 @@ See the following pages for performance related investigations with plenty of fl
 ## What is fast enough
 
 "wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
-
+"Java applications typically remain below 10% for this kind of task I think."
 
 ### Why Did You Render
 
