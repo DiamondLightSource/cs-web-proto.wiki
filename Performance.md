@@ -15,6 +15,11 @@ See the following pages for performance related investigations with plenty of fl
 - [Things which are always hard in React](https://medium.com/wix-engineering/two-mistakes-in-react-js-we-keep-doing-over-and-over-again-b1aea20fb3f0)
 - the `about:performance` tab in Firefox gives limited information about the performance of different tabs
 
+## What is fast enough
+
+"wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
+
+
 ### Why Did You Render
 
 This is a useful tool for determining why a component has rendered. [The documentation](https://github.com/welldone-software/why-did-you-render) is quite straight-forward.
