@@ -1,4 +1,14 @@
-Each type of widget has a number of properties. Each property is one of the following types.
+Each type of widget has a number of properties. Each property is one of a set of types.
+
+Types are useful for:
+
+* parsing display files of different formats
+* checking objects to be rendered and reporting problems
+* providing an editor
+
+For these reasons, we need more than TypeScript types available so that we can have access to these types at runtime. PropTypes is the way for checking types in React without TypeScript, but the combination of PropTypes and TypeScript can be a bit clunky.
+
+### Types in existing applications
 
 | Display Builder | Opibuilder    | Required? | Notes                   |
 | --------------- | ------------- |-----------|-------------------------|
