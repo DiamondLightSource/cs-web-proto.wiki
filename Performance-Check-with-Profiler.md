@@ -2,8 +2,6 @@ Recently we have added the `Profiler` component to the main body of the applicat
 
 This wiki outlines how we can use that as part of our evaluation process when making significant changes to the architecture of the application.
 
-// TODO: Finish this wiki
-
 # Profiling with Chrome
 
 The first step of investigating a change is to take a look at it in the Chrome profiler.
