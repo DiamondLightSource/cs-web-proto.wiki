@@ -2,6 +2,13 @@ Recently we have added the `Profiler` component to the main body of the applicat
 
 This wiki outlines how we can use that as part of our evaluation process when making significant changes to the architecture of the application.
 
+# Setup
+
+To provide the best chance of measuring the performance of the web application without other considerations, we have access to some Windows laptops which we can be relatively sure other people are not accessing and using at the same time.
+This approach is recommended over using a Windows virtual machine.
+
+For the time being, we are primarily using simulation PVs to avoid network effects, although this will of course be a consideration in the future.
+
 # Profiling with Chrome
 
 The first step of investigating a change is to take a look at it in the Chrome profiler.
