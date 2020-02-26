@@ -9,6 +9,8 @@ This approach is recommended over using a Windows virtual machine.
 
 For the time being, we are primarily using simulation PVs to avoid network effects, although this will of course be a consideration in the future.
 
+If you would like to create a new screen for performance testing, consider using the tools [here](https://gitlab.diamond.ac.uk/controls/python3/wdm_performance_test).
+
 # Profiling with Chrome
 
 The first step of investigating a change is to take a look at it in the Chrome profiler.
