@@ -13,4 +13,7 @@ Using the React profiler in Chrome can give you a good understanding of what is 
 
 # Profiling with Profiler
 
+The main application page now uses the [React Profiler](https://reactjs.org/blog/2018/09/10/introducing-the-react-profiler.html) component to produce useful output about how long renders took.
+The application of this tool and its useful output in the console has made it much easier to measure changes, as this process was quite involved using the Chrome profiler before.
+
 # Profiling the Production Build
