@@ -78,7 +78,7 @@ You can produce this while keeping the profiler component working with:
 
 Then run the built code with:
 
-```serve -s build -l 3000```
+```npx serve -s build -l 3000```
 
 where the number after the -l argument should match the port you specified as `baseUrl` in `src/settings.ts`.
 
