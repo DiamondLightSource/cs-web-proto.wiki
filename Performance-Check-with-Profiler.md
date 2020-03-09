@@ -31,6 +31,7 @@ Given that we are looking to maintain a 10 Hz update rate across a range of oper
 Open `src/settings.ts` and apply:
 
 ```js
+export const profilerEnabled = true;
 export const simulationTime = 1000;
 ```
 
