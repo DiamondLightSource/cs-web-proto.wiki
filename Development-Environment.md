@@ -30,12 +30,6 @@ This brings `node` in as a dependency.
 
 ## Using npm
 
-You can then install packages to a local repository like so:
-
-```bash
-npm install package-name
-```
-
 You can use this to set up `cs-web-proto` like so: cloning the cs-web-proto repository associated with this page, install the packages it requires and start the webserver:
 
 ```bash
@@ -43,6 +37,12 @@ git clone https://github.com/dls-controls/cs-web-proto.git
 cd cs-web-proto
 npm install
 npm start
+```
+
+To add a new dependency, use `npm install` as well:
+
+```bash
+npm install package-name
 ```
 
 # Testing
