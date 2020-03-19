@@ -109,6 +109,16 @@ Here are the extensions we have installed in our VSCode installations:
   - We also found it useful to automatically perform formatting on save, set this in the preferences by going to **File > Preferences > Settings** and search for _editor format_ then tick the box entitled _editor: Format On Save_
 - [Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest) - testing framework which is used in many React projects including cs-web-proto
 
+# Windows Subsystem for Linux (WSL)
+
+This is fairly straightforward once you have WSL installed.
+
+[This documentation](https://code.visualstudio.com/docs/remote/wsl) explains how to use VS Code.
+
+## Troubleshooting
+
+Using `npm install` can present problems. I can work around these by closing VS Code whenever I run an `npm install` command.
+
 # Continuous Integration
 
 cs-web-proto uses the github plugins [Travis](https://github.com/marketplace/travis-ci) and [Coveralls](https://coveralls.io/) on pushes to validate commits on push. This is used as a prerequisite for merging.
