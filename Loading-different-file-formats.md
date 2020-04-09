@@ -37,15 +37,15 @@ All the file parsers are currently in `src/ui/widgets/EmbeddedDisplay`. `opiPars
 * call `parseWidget()` passing the parsed files and function objects
 * 'register' this file parser in `embeddedDisplay.ts`
 
-
-
 ## .opi files
 
 The CS-Studio display manager BOY uses an xml format (`.opi`). We can load opi files with a few difficulties.
 
+Since rules act on named properties, and we do not necessarily use the same property names as the original widgets, we need to edit the content of each rule to ensure the property names are correct. Additionally, we sometimes need to convert the value from a rule into the appropriate object. We use a 'patch function' for this. 
+
 ## .bob files
 
-The Phoebus Display Builder (see [Github](https://github.com/shroffk/phoebus/)) has a clean xml-based file format (`.bob`), improved from the CS-Studio format. It should be possible to load this file format by converting to our json-based format on the fly.
+The Phoebus Display Builder (see [Github](https://github.com/shroffk/phoebus/)) has a clean xml-based file format (`.bob`), improved from the CS-Studio format. Parsing `.bob` files is similar but slightly different to parsing `.opi` files.
 
 ### Example
 
