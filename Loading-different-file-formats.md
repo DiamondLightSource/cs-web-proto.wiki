@@ -47,14 +47,6 @@ The CS-Studio display manager BOY uses an xml format (`.opi`). We can load opi f
 
 The Phoebus Display Builder (see [Github](https://github.com/shroffk/phoebus/)) has a clean xml-based file format (`.bob`), improved from the CS-Studio format. It should be possible to load this file format by converting to our json-based format on the fly.
 
-
-### Notes
-
-* Bob files are pixel-positioned so we will use absolute positioning.
-* We will need a one-to-one mapping between widgets.
-* We should define a top-level `Display` widget as used in CS-Studio and Display Builder.
-
-
 ### Example
 
 A screen containing only one Label widget looks like this:
