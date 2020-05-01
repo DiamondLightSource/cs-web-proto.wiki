@@ -17,6 +17,7 @@
 * Plotting (2D and 3D)
   * Server-side plotting
   * Nivo charts, plotly
+  * How does Jupyter do plotting?
 * Understand Z-ordering and click pass-through
 * Themes, styles and classes
 * JavaScript VTypes and handling EPICS7
