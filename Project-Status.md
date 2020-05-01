@@ -28,6 +28,7 @@
 * Packaging as an Electron app
 * Editor
 * Formula functions as in Phoebus
+* Review existing projects
 * Documentation
 
 # Outstanding tasks
