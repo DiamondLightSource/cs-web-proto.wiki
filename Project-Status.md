@@ -1,4 +1,3 @@
-
 # Work packages
 
 * Widget interface
@@ -29,14 +28,15 @@
 * Editor
 * Formula functions as in Phoebus
 * Review existing projects
+  * _React Automation Studio_
 * Documentation
 
 # Outstanding tasks
 
 * Complete macro changes
 * Handle multiple PVs on one widget (see Phoebus widget runtime code)
+  * Could all these PVs be part of a single device?
 * Define rule capabilities
-* Review _React Automation Studio_
 * Prototype Pyburt UI
 * Can a widget define its own new prop type?
 * Simplify 'wrappers' and avoid extra divs where possible
