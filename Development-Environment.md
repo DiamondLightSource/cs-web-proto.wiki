@@ -147,11 +147,25 @@ npm test -- --watchAll=false --coverage
 
 For local testing, it can be convenient to [[simulate a control system| Simulating a control system]].
 
+# Remote Access
 
+Having made some awesome changes to the app, it is quite likely you want to show them to other people!
+Unfortunately, it's not quite as impressive when you say, "Oh you have to come over to MY computer, though".
+*Fortunately*, it is possible to expose the app to other machines, and it is quite easy to make your version of the app available within the Diamond network - anyone on the local network, controls network, Diamond VPN or WiFi.
 
+Firstly, find out the hostname of your machine:
 
+```bash
+$ hostname
+mypc.diamond.ac.uk
+```
 
+Then, using the template in `settings.ts.template`, create a new `baseUrl` value in `settings.ts`, and add an appropriate port.
+You may have to include the *http://* prefix:
 
+```typescript
+export const baseUrl = "http://mypc.diamond.ac.uk:3000"
+```
 
-
-
+Now when you run up your app, it will not be available through `localhost` as by default, instead go to *http://mypc.diamond.ac.uk:3000* to find your application.
+The good news is that other people can do this from their machines, phones, tablets, smartwatches, other web-enabled thing, and see your awesome app!
