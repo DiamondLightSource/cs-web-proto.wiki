@@ -161,11 +161,22 @@ mypc.diamond.ac.uk
 ```
 
 Then, using the template in `settings.ts.template`, create a new `baseUrl` value in `settings.ts`, and add an appropriate port.
-You may have to include the *http://* prefix:
+You may have to include the `http://` prefix:
 
 ```typescript
-export const baseUrl = "http://mypc.diamond.ac.uk:3000"
+export const baseUrl = "http://mypc.diamond.ac.uk:3000";
 ```
 
 Now when you run up your app, it will not be available through `localhost` as by default, instead go to *http://mypc.diamond.ac.uk:3000* to find your application.
 The good news is that other people can do this from their machines, phones, tablets, smartwatches, other web-enabled thing, and see your awesome app!
+
+## Coniql
+
+Just a note to say that it is perfectly valid to have your app server and coniql server running on two different machines!
+The `coniqlSocket` constant may *not* require the `http://` prefix.
+For example:
+
+```typescript
+export const baseUrl = "http://mypc.diamond.ac.uk:3000";
+export const coniqlSocket = "otherpc.diamond.ac.uk:8000"; 
+```
