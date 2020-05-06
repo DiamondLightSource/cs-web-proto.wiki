@@ -8,6 +8,7 @@
 * Positioning and layouts
 * Filesystem layout and file serving
   * Opening files in different screen locations
+  * URL formats
 * Performance and benchmarking
   * Coniql
   * Websocket performannce, including arrays
@@ -24,16 +25,17 @@
 * Load EDM files directly
 * Databrowser
 * GDA UIs
+* Local application launches
 * Packaging as an Electron app
 * Editor
 * Formula functions as in Phoebus
 * Review existing projects
   * _React Automation Studio_
+* Javascript build system
 * Documentation
 
-# Outstanding tasks
+# Tasks
 
-* Complete macro changes
 * Handle multiple PVs on one widget (see Phoebus widget runtime code)
   * Could all these PVs be part of a single device?
 * Define rule capabilities
@@ -42,7 +44,17 @@
 * Simplify 'wrappers' and avoid extra divs where possible
 * Allow group-box style border on any widget
 * Forbid unrecognised parameters in prop-types
+* Allow PV values to be used as symbols, as in the EDM `MenuMuxPV` widget
+* Make widget parsing more generic by allowing:
+  * complex parsers to create multiple props
+  * widgets to provide their own custom parsers
 
 # Fixes
 
 * Handle unrecognised protocol (`xyz://`) better
+* Handle alignment of groups in `.bob` files
+* Add exponential formatting in text updates
+* Add 'precision from PV' option to text updates
+* `Position` class name clashes with built-in `Position` type
+* Disable action button when writing to read-only PV
+* Text update jitters with number turns negative
