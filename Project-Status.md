@@ -58,4 +58,4 @@
 * Add 'precision from PV' option to text updates
 * `Position` class name clashes with built-in `Position` type
 * Disable action button when writing to read-only PV
-* Text update jitters with number turns negative
+* Text update jitters when number turns negative
