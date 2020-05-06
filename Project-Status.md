@@ -21,6 +21,7 @@
 * Understand Z-ordering and click pass-through
 * Themes, styles and classes
 * JavaScript VTypes and handling EPICS7
+  * Use Coniql's `tartiflette` branch
   * Do we need to handle arbitrary structures?
 * Load EDM files directly
 * Databrowser
