@@ -49,6 +49,7 @@
 * Make widget parsing more generic by allowing:
   * complex parsers to create multiple props
   * widgets to provide their own custom parsers
+* Investigate _React Testing Library_
 
 # Fixes
 
