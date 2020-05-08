@@ -71,3 +71,5 @@ The implementation is as follows:
 * an additional property `rawPvName` is added to props
 
 This logic is in the `useMacros.ts` file, which contains the `useMacros` hook, as well as each container widget.
+
+We are providing the `${DID}` macro, but not yet `${DNAME}` or `${LCID}`.
