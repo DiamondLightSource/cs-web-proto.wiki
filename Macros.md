@@ -60,15 +60,14 @@ The following two points are challenging:
 * The component is created with the unresolved PV name, but the middleware requires the resolved PV name in order to create the correct subscription.
 * The component doesn't know the resolved PV name, but needs it at runtime.
 
-Since each widget has an effective macro dictionary, the easiest way to implement this is to resolve macros at render time. If this proves to be too slow, we will have to investigate caching the resolved macros.
+Since each widget has an effective macro dictionary, the easiest way to implement this is to resolve macros at render time. This also handles the above two points because the component then has access to the resolved PV name. If this proves to be too slow, we will have to investigate caching the resolved macros.
 
-The initial implementation is as follows:
+The implementation is as follows:
 
-* the macro map (as is natural global state of the application) is held in the store
-* macros are also passed to the widget as props; these ones take precedences
-* at render time the macros are resolved on all values of type string in props
+* there is a global macro map held in the store
+* container widgets may define their own macro maps; these take precedence
+* container widgets provide macros via `MacroContext` objects. The `MacroContext` object also contains a function that allows child components to update macros of a parent
+* at render time the macro map for each widget is assembled from global macros, the containing macro context and the widget's own props.  These macros are resolved on all values of type string in props
 * an additional property `rawPvName` is added to props
 
-This logic is in the `macroWrapper` higher-order component.
-
-###
+This logic is in the `useMacros.ts` file, which contains the `useMacros` hook, as well as each container widget.
