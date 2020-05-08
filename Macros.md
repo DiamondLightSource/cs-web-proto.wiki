@@ -38,7 +38,7 @@ Both of these capabilities are desirable, but probably not by the same mechanism
 
 ## The macro hierarchy
 
-The above refers to global macros. However, the real situation is a little more complicated. In practice there are different scopes of macros:
+The above refers to global macros. However, the real situation is a little more complicated. In practice there are different scopes of macros, increasing in priority:
 
 * values of properties on that widget (e.g. `pv_name`)
 * global macros
@@ -46,10 +46,7 @@ The above refers to global macros. However, the real situation is a little more 
 * macros hard-coded into the screen
 * special macros `$(DID)` `$(DNAME)` and `$(LCID)`
 
-Priority increases as you descend the list.
-
 What this means is that each widget has its own effective macros, determined by merging the macros appropriately at load time.
-
 
 ## Implementation
 
@@ -78,3 +75,4 @@ We are providing the `${DID}` macro, but not yet `${DNAME}` or `${LCID}`.
 
 * The `${DNAME}` and `${LCID}` macros
 * Allowing PV values to be used as macro values (as in the EDM MenuMuxPV widget)
+* Ensuring that nested macros are correctly resolved i.e. if `B=C`, `pvName` is `A${B}` and `tooltip` is `PV: ${pvName}`, ensuring that `tooltip` is `PV: AC`.
