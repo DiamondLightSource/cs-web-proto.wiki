@@ -73,3 +73,8 @@ The implementation is as follows:
 This logic is in the `useMacros.ts` file, which contains the `useMacros` hook, as well as each container widget.
 
 We are providing the `${DID}` macro, but not yet `${DNAME}` or `${LCID}`.
+
+### Not yet implemented
+
+* The `${DNAME}` and `${LCID}` macros
+* Allowing PV values to be used as macro values (as in the EDM MenuMuxPV widget)
