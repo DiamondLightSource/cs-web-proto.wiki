@@ -45,6 +45,7 @@
 * Simplify 'wrappers' and avoid extra divs where possible
 * Allow group-box style border on any widget
 * Forbid unrecognised parameters in prop-types
+  * This would probably need to be done in `parser.json` when parsing files
 * Allow PV values to be used as symbols, as in the EDM `MenuMuxPV` widget
 * Make widget parsing more generic by allowing:
   * complex parsers to create multiple props
