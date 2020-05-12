@@ -1,4 +1,4 @@
-# Work packages
+# Larger work packages
 
 * Widget interface
   * Prop types at runtime
@@ -35,7 +35,7 @@
 * Javascript build system
 * Documentation
 
-# Tasks
+# Smaller tasks
 
 * Handle multiple PVs on one widget (see Phoebus widget runtime code)
   * Could all these PVs be part of a single device?
