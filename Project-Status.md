@@ -1,4 +1,4 @@
-If you plan to look at one of these tasks, put your name beside it, and let people know in the Slack channel.
+Some tasks that might be good for new starters are highlighted in bold. If you plan to look at one of these tasks, put your name beside it, and let people know in the Slack channel.
 
 # Larger work packages
 
