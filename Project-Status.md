@@ -59,6 +59,8 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
 
 # Fixes
 
+* Add widgets for all the graphical elements that Phoebus has
+  * See https://github.com/dls-controls/cs-web-proto/issues/74
 * Handle unrecognised protocol (`xyz://`) better
 * Handle alignment of groups in `.bob` files
 * Add exponential formatting in text updates
