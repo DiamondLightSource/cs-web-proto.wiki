@@ -1,11 +1,14 @@
+If you plan to look at one of these tasks, put your name beside it, and let people know in the Slack channel.
+
 # Larger work packages
 
-* Widget interface
+* Widget interface - Will Rogers
   * Prop types at runtime
   * Default props
   * Widget registration
   * How functional widgets should share common code
 * Positioning and layouts
+  * Which of the possibilities of CSS positioning should be available?
 * Filesystem layout and file serving
   * Opening files in different screen locations
   * URL formats
@@ -14,7 +17,7 @@
   * Websocket performannce, including arrays
   * Benchmarking suite
   * JS code
-* Plotting (2D and 3D)
+* Plotting (2D and 3D) - Bryan Tester
   * Server-side plotting
   * Nivo charts, plotly
   * How does Jupyter do plotting?
