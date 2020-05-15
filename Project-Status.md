@@ -22,14 +22,16 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
   * Nivo charts, plotly
   * How does Jupyter do plotting?
 * Understand Z-ordering and click pass-through
+  * EDM click pass through widgets to those beneath. Is this useful? How easy would it be?
 * Themes, styles and classes
 * JavaScript VTypes and handling EPICS7
   * Use Coniql's `tartiflette` branch
   * Do we need to handle arbitrary structures?
 * Load EDM files directly
 * Databrowser
+  * This depends on plotting capability
 * GDA UIs
-* Local application launches
+* Launching other applications from the web UI
 * Packaging as an Electron app
 * Editor
 * Formula functions as in Phoebus
@@ -40,6 +42,7 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
 
 # Smaller tasks
 
+* Load different CS-Studio screens and assess how well they work
 * Handle multiple PVs on one widget (see Phoebus widget runtime code)
   * Could all these PVs be part of a single device?
 * Define rule capabilities
