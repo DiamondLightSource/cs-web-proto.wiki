@@ -12,7 +12,7 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
 * Filesystem layout and file serving
   * Opening files in different screen locations
   * URL formats
-* Performance and benchmarking
+* Performance and benchmarking - Tim Guite
   * Coniql
   * Websocket performannce, including arrays
   * Benchmarking suite
