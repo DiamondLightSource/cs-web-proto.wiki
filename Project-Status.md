@@ -7,6 +7,7 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
   * Default props
   * Widget registration
   * How functional widgets should share common code
+  * Can a widget define its own new prop type?
 * Positioning and layouts
   * Which of the possibilities of CSS positioning should be available?
 * Filesystem layout and file serving
@@ -35,19 +36,17 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
 * Packaging as an Electron app
 * Editor
 * Formula functions as in Phoebus
-* Review existing projects
+* **Review existing projects**
   * _React Automation Studio_
 * Javascript build system
 * Documentation
 
-# Smaller tasks
+# Medium-sized tasks
 
-* Load different CS-Studio screens and assess how well they work
 * Handle multiple PVs on one widget (see Phoebus widget runtime code)
   * Could all these PVs be part of a single device?
 * Define rule capabilities
 * Prototype Pyburt UI
-* Can a widget define its own new prop type?
 * Simplify 'wrappers' and avoid extra divs where possible
 * Allow group-box style border on any widget
 * Allow PV values to be used as symbols, as in the EDM `MenuMuxPV` widget
@@ -55,10 +54,10 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
   * allow complex parsers to create multiple props
   * allow widgets to provide their own custom parsers
   * forbid unrecognised fields (at least in json files)
-* Investigate _React Testing Library_
 
 # Fixes
 
+* **Load different CS-Studio screens and assess how well they work**
 * **Try to create a beamline synoptic more closely**
 * **Add widgets for all the graphical elements that Phoebus has**
   * See https://github.com/dls-controls/cs-web-proto/issues/74
