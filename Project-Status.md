@@ -59,12 +59,14 @@ If you plan to look at one of these tasks, put your name beside it, and let peop
 
 # Fixes
 
-* Add widgets for all the graphical elements that Phoebus has
+* **Try to create a beamline synoptic more closely**
+* **Add widgets for all the graphical elements that Phoebus has**
   * See https://github.com/dls-controls/cs-web-proto/issues/74
-* Handle unrecognised protocol (`xyz://`) better
+* **Handle unrecognised protocol (`xyz://`) better**
+  * This is easy to reproduce but will end up exploring how [[Redux]] works in the app
+* **Make demo PVs update less quickly**
+  * This is easy to reproduce but will end up exploring how [[Redux]] works in the app
 * Handle alignment of groups in `.bob` files
-* Add exponential formatting in text updates
-* Add 'precision from PV' option to text updates
 * `Position` class name clashes with built-in `Position` type
 * Disable action button when writing to read-only PV
 * Text update jitters when number turns negative
