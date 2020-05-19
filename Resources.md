@@ -13,6 +13,7 @@ Useful resources for learning about React and this project.
 - [Jest Docs](https://jestjs.io/docs/en/getting-started)
 - [Enzyme Docs](https://enzymejs.github.io/enzyme/)
 - [HTML Element Referece](https://www.w3schools.com/tags/) - yes we are using React but it all boils down to HTML tags in the end!
+- [EPICS Normative Types](http://epics-pvdata.sourceforge.net/alpha/normativeTypes/normativeTypes.html)
 
 # Useful blog posts and articles
 
