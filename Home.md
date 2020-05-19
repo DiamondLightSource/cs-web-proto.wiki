@@ -8,3 +8,4 @@ Some useful notes for understanding the project:
 
 * [[Redux]] - how data flows around the application
 * [[How to make a widget]]
+* [[Resources]] - collection of useful links and resources which have been found through trial and error
