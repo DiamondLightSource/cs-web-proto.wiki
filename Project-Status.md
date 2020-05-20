@@ -54,6 +54,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
   * allow complex parsers to create multiple props
   * allow widgets to provide their own custom parsers
   * forbid unrecognised fields (at least in json files)
+* Investigate [React Testing Library](https://github.com/testing-library/react-testing-library)
 
 # Fixes
 
