@@ -24,6 +24,7 @@ There are many different axes to test along and neither this page nor our work i
 - Check out the git repository for [Coniql](https://github.com/dls-controls/coniql)
 - Check out the `benchmarking` or `benchmarking-tartiflette` branch depending on which version of the server you would like to test
 - Start the server running with `pipenv run python -m coniql.server` or `pipenv run python -m coniql` for tartiflette
+- Open a new terminal in which to run the clients
 
 
 # Results
