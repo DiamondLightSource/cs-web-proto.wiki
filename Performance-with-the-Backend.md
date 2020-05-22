@@ -13,9 +13,36 @@ There are many different axes to test along and neither this page nor our work i
 
 # Description of test clients
 
+## pyThroughputTest.py
+
+Uses [py-graphql-client](https://github.com/ecthiender/py-graphql-client) for the web socket subscriptions.
+
+Sets the subscription going and has a callback which increments a variable.
+Data loading is always performed with in py-graphql-client code, and the callback can be used to implement the decoding and verification steps.
+
+## jsThroughputTest.py
+
+This client runs as a node.js script, using the [graphqurl](https://github.com/hasura/graphqurl) package, which is a thin wrapper over the well-known Apollo client.
+
+The subscription returns an `Observable` object which returns promises that execute each time the observable (subscription) changes.
+We also return a promise which returns after a timeout which we specify has occurred.
+This promise then returns the calculated frequency.
+
+Loading is always performed, decoding and verification can be enabled as needed.
+
+## asyncClient.py
+
+This Python client uses some of the GraphQL constants specified in py-graphql-client, but uses asyncio to perform the subscriptions via the [websockets](https://pypi.org/project/websockets/) package.
+
+It is set up to measure the time taken for a specific number of messages to arrive, and then calculates the frequency based on the time taken.
+This makes the runtime slightly unpredictable.
+
 ## Limitations
 
 ## Improvements
+
+Improved support for websocket subscriptions with GraphQL is apparently now supported in the V3 alpha release of [gql](https://github.com/graphql-python/gql/issues/42), a widely used Python client.
+It would be worth implementing this client and comparing it to the basic websockets implementation described above.
 
 # Methodology for testing
 
