@@ -23,9 +23,23 @@ There are many different axes to test along and neither this page nor our work i
 
 - Check out the git repository for [Coniql](https://github.com/dls-controls/coniql)
 - Check out the `benchmarking` or `benchmarking-tartiflette` branch depending on which version of the server you would like to test
+- Install the python environment - `pipenv install --dev`
+- Install [node.js](https://nodejs.org/en/) on your machine and install the necessary packages - `npm install --dev`
+
+## Run
+
 - Start the server running with `pipenv run python -m coniql.server` or `pipenv run python -m coniql` for tartiflette
 - Open a new terminal in which to run the clients
+- JS Client - `node benchmark/jsThroughput.js`
+- Python Client - `pipenv run python benchmark/asyncClient.py`
 
+## Measure
+
+At the end of the run, the client will print the measured frequency of messages to the terminal.
+This can be easily imported into a spreadsheet program.
+I would recommend running the client 3 times and taking the average, as this is a good proxy for our use case, although there are also good arguments for taking the fastest time (highest frequency) only.
+
+It should be straightforward to change the client code to test different wavelength sizes and frequencies.
 
 # Results
 
