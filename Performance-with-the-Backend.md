@@ -39,6 +39,15 @@ This makes the runtime slightly unpredictable.
 
 ## Limitations
 
+Due to the different frameworks in use, the clients are all testing slightly different things.
+For example, the JS client always loads the JSON message into an object.
+For large waveforms, this may have a significant effect.
+
+As we will see below, the decoding step adds significant computing cost to the process, so different decoding implementations may lead to different measurements.
+
+As the server and client are both running on the same machine, the network connection is unlikely to be a source of delay, although competition for other computer resources could potentially be hindering the ability to process large waveforms.
+The network is another aspect which requires testing, as it will be a relevant concern upon deployment.
+
 ## Improvements
 
 Improved support for websocket subscriptions with GraphQL is apparently now supported in the V3 alpha release of [gql](https://github.com/graphql-python/gql/issues/42), a widely used Python client.
