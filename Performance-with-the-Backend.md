@@ -81,10 +81,25 @@ It should be straightforward to change the client code to test different wavelen
 
 ![Initial Client Comparison](Images/BackendPerformance_InitialComparison.png)
 
+In this initial chart we see the three clients compared in the situation where loading of the waveform, decoding and verification against known values are all being performed.
+We can see that py-graphql-client falls away an order of magnitude earlier than the other clients, so we can dismiss it for further tests.
+It is worth noting that this demonstrates that some clients can work better than others.
+
+![Initial Client Comparison, focussing on asyncio and JS](Images/BackendPerformance_InitialComparison2.png)
+
+Using the same data as above but focussing on the JS client and asyncio client only, between the range of 10e5 and 10e6 elements, we see that the two clients are fairly evenly matched.
+This might also lead us to believe that we have reached the limits of the transfer rate, or are certainly pushing them - as we have two clients both performing to a similar level.
+
+However, the graph below, of the same data rate but removing the verification step, clearly shows the the asyncio client with a much more consistent message frequency across the range.
+The JS client performs very similarly to the previous test.
+Therefore, it appears that the verification step was requiring a large computational load from the asyncio client, which was interfering with its ability to receive new messages.
+This does not appear to be the case with the JS client.
+
 ![No verification](Images/BackendPerformance_NoVerification.png)
+
+Removing the decoding step provides very similar results to the previous test.
+This is not hugely surprising, as both JS and Python have efficient tools for encoding and decoding base64 arrays.
 
 ![No verification or decoding](Images/BackendPerformance_NoVerificationOrDecoding.png)
 
 ## Original vs Tartiflette
-
-![Tartifletter comparison](Images/BackendPerformance_TartifletteComparison.png)
