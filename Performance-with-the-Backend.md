@@ -53,6 +53,9 @@ The network is another aspect which requires testing, as it will be a relevant c
 Improved support for websocket subscriptions with GraphQL is apparently now supported in the V3 alpha release of [gql](https://github.com/graphql-python/gql/issues/42), a widely used Python client.
 It would be worth implementing this client and comparing it to the basic websockets implementation described above.
 
+Ideally, all of the clients would have very similar structures, allowing for the same control of parameters and functionality.
+At the moment this is not possible because of the packages being used to implement the GrapqhQL control in the JS client, but perhaps a more direct approach is possible which would allow it.
+
 # Methodology for testing
 
 ## Setup
