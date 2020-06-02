@@ -9,7 +9,7 @@ This page specifies the methodology and some results around the questions:
 - what data rate can the client handle and how does this compare to server performance?
   - where is our overall bottleneck likely to be?
 
-There are many different axes to test along and neither this page nor our work is likely to cover all of them; it is important to understand *what* we are testing and *how we are testing it* so that we can improve and make decisions in the future.
+There are many different axes to test along and neither this page nor our work is likely to cover all of them; it is important to understand _what_ we are testing and _how we are testing it_ so that we can improve and make decisions in the future.
 
 # Description of test clients
 
@@ -79,4 +79,12 @@ It should be straightforward to change the client code to test different wavelen
 
 # Results
 
+![Initial Client Comparison](Images/BackendPerformance_InitialComparison.png)
+
+![No verification](Images/BackendPerformance_NoVerification.png)
+
+![No verification or decoding](Images/BackendPerformance_NoVerificationOrDecoding.png)
+
 ## Original vs Tartiflette
+
+![Tartifletter comparison](Images/BackendPerformance_TartifletteComparison.png)
