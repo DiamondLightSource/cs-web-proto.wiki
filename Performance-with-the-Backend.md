@@ -129,7 +129,8 @@ Again, this shows very similar results to the original implementation.
 
 Interestingly, CPU load during the larger tests - around 3e6 and up - shows some of the cores on the machine maxing out.
 The memory usage also starts to increase dramatically at the same size of waveforms.
-I am not exactly sure where this is coming from, as the server simulation is implemented with `numpy.roll` which performs an in place transformation.
+Memory usage has been seen to max out, killing both the server and client processes.
+The exact cause of this is unclear, as the server simulation is implemented with `numpy.roll` which performs an in place transformation.
 Perhaps the client should more clearly dictate that it is fine to delete the message being sent?
 
 This will require further investigation.
