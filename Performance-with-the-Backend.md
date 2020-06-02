@@ -76,7 +76,7 @@ At the moment this is not possible because of the packages being used to impleme
 
 At the end of the run, the client will print the measured frequency of messages to the terminal.
 This can be easily imported into a spreadsheet program.
-I would recommend running the client 3 times and taking the average, as this is a good proxy for our use case, although there are also good arguments for taking the fastest time (highest frequency) only.
+Run the client 3 times and taking the average, as this is a good proxy for our use case, although there are also good arguments for taking the fastest time (highest frequency) only.
 
 It should be straightforward to change the client code to test different wavelength sizes and frequencies.
 
