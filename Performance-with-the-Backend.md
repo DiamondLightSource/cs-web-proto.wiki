@@ -102,4 +102,38 @@ This is not hugely surprising, as both JS and Python have efficient tools for en
 
 ![No verification or decoding](Images/BackendPerformance_NoVerificationOrDecoding.png)
 
+Finally, although as noted above the JS client always loads the JSON string into an object, this is not the case in Python.
+Therefore we can modify the client to wait for the message to be received and then do nothing with it.
+Given that we have tested the connection with verification, we can be confident that the data being sent is correct, and removing computation on the incoming data should allows us to measure values closer to the maximum throughput of the server.
+
+![Asyncio no loading](Images/BackendPerformance_InitialNoLoading.png)
+
+This shows that the message rate begins to drop off above 2e6 elements. Further discussion below in the comparison with tartiflette.
+
 ## Original vs Tartiflette
+
+![Tartiflette Comparison](Images/BackendPerformance_TartifletteComparison.png)
+
+Tartiflette is a different GraphQL server which has been implemented for coniql.
+The above chart, using the no-verification, no-decoding test, demonstrates that there is little performance difference between the original and tartiflette implementation.
+This suggests that in these tests, the limit is with the client, not the server.
+
+We also replicate the no loading test from above:
+
+![Tartiflette Comparison](Images/BackendPerformance_TartifletteComparison2.png)
+
+Again, this shows very similar results to the original implementation.
+
+Interestingly, CPU load during the larger tests - around 3e6 and up - shows some of the cores on the machine maxing out.
+The memory usage also starts to increase dramatically at the same size of waveforms.
+I am not exactly sure where this is coming from, as the server simulation is implemented with `numpy.roll` which performs an in place transformation.
+Perhaps the client should more clearly dictate that it is fine to delete the message being sent?
+
+This will require further investigation.
+It does indicate, however, that we are testing the internal limits of the machine, rather than the protocol itsel, which is a good thing.
+The next obvious limit to test is the transfer rate which can be achieved over the network.
+This can be tested by running the same tests as above on separate machines which are located on the same network.
+
+![CPU Usage](Images/BackendPerformance_CPUUsage.png)
+
+![Memory Usage](Images/BackendPerformance_MemoryUsage.png)
