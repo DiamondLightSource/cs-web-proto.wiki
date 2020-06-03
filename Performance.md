@@ -13,6 +13,10 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 
 ### Plots
 
+### Data throughput
+
+How fast do we need to get data into the browser over GraphQL?
+
 ### Page loading
 
 ### Other 
