@@ -1,11 +1,21 @@
 This page is for discussing performance considerations.
 
+
+## What is fast enough?
+
+If cs-web-proto is as fast as preexisting java-based tools then it can replace these tools. 
+
+* "wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
+* "Java applications typically remain below 10% for this kind of task I think." 
+
 [This paper](files/epics-ui-performance.pdf) was an attempt to measure
 performance of different EPICS UIs.
 That paper used a Soft IOC with 500 PVs iterating from 0-99 at 10 Hz. The IOC was run locally on the machine to remove the effects of network variations.
 Other resources from the paper can be found here: http://accelconf.web.cern.ch/AccelConf/ICALEPCS2013/html/sessi0n.htm (**TUMIB10**).
 
-It would be interesting to replicate this setup with EDM, CS-Studio and CS-Web-Proto, first using local PVs and then PVAccess. At a later date, CA could be used but this has not yet been implemented for CS-Web-Proto.
+It would be interesting to replicate this setup with EDM, CS-Studio and CS-Web-Proto, first using local PVs and then channel access and PVAccess.
+
+## Performance-related resources
 
 See the following pages for performance related investigations with plenty of flame graphs and mishaps which I have been learning from:
 
@@ -14,13 +24,6 @@ See the following pages for performance related investigations with plenty of fl
 - [Optimizing React in practice](https://marmelab.com/blog/2017/02/06/react-is-slow-react-is-fast.html)
 - [Things which are always hard in React](https://medium.com/wix-engineering/two-mistakes-in-react-js-we-keep-doing-over-and-over-again-b1aea20fb3f0)
 - the `about:performance` tab in Firefox gives limited information about the performance of different tabs
-
-## What is fast enough?
-
-If cs-web-proto is as fast as preexisting java-based tools then it can replace these tools. 
-
-* "wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
-* "Java applications typically remain below 10% for this kind of task I think." 
 
 ### Why Did You Render
 
