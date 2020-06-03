@@ -5,10 +5,19 @@ This page is for discussing performance considerations. See also:
 
 # What is fast enough?
 
-If cs-web-proto is as fast as preexisting java-based tools then it can replace these tools. 
+If cs-web-proto is as fast as pre-existing java-based tools then it can replace these tools. 
 
-* "wahrogers: I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough. "
-* "Java applications typically remain below 10% for this kind of task I think." 
+### Text updates
+
+* I think 500 PVs at 10 Hz using 10% of a CPU is clearly good enough.
+
+### Plots
+
+### Page loading
+
+### Other 
+
+### Comparisons
 
 [This paper](files/epics-ui-performance.pdf) was an attempt to measure
 performance of different EPICS UIs.
