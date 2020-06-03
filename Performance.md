@@ -17,6 +17,8 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 
 How fast do we need to get data into the browser over GraphQL?
 
+See also [[Performance with the Backend]].
+
 ### Page loading
 
 ### Other 
