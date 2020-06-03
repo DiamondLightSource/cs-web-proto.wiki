@@ -13,6 +13,8 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 
 ### Plots
 
+* The Diagnostics summary screen has a 2D plot of a PV with 786432 elements
+
 ### Data throughput
 
 How fast do we need to get data into the browser over GraphQL?
