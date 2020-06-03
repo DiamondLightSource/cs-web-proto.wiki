@@ -5,7 +5,7 @@ This page is for discussing performance considerations. See also:
 
 # What is fast enough?
 
-If cs-web-proto is as fast as pre-existing java-based tools then it can replace these tools. 
+If cs-web-proto is as fast as pre-existing java-based tools then it can replace these tools. It is generally accepted that control system screens are not required to update faster than 10 Hz.
 
 ### Text updates
 
