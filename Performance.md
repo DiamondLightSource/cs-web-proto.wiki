@@ -14,6 +14,7 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 ### Plots
 
 * The Diagnostics summary screen has a 2D plot of a PV with 786432 elements updating at 5 Hz
+* For PVs with more than 1e6 elements we expect to encode in a video stream
 
 ### Data throughput
 
@@ -22,6 +23,7 @@ How fast do we need to get data into the browser over GraphQL?
 See also [[Performance with the Backend]], which suggests that we can transfer arrays of 1e5 elements at 10 Hz, but that 1e6 elements is more of a challenge.
 
 * The Diagnostics summary screen has a 2D plot of a PV with 786432 elements updating at 5 Hz
+* For PVs with more than 1e6 elements we expect to encode in a video stream
 
 ### Page loading
 
