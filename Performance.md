@@ -1,7 +1,9 @@
-This page is for discussing performance considerations.
+This page is for discussing performance considerations. See also:
 
+* [[Performance with the Backend]]
+* [[Performance Check with Profiler]]
 
-## What is fast enough?
+# What is fast enough?
 
 If cs-web-proto is as fast as preexisting java-based tools then it can replace these tools. 
 
@@ -15,7 +17,7 @@ Other resources from the paper can be found here: http://accelconf.web.cern.ch/A
 
 It would be interesting to replicate this setup with EDM, CS-Studio and CS-Web-Proto, first using local PVs and then channel access and PVAccess.
 
-## Performance-related resources
+# Performance-related resources
 
 See the following pages for performance related investigations with plenty of flame graphs and mishaps which I have been learning from:
 
