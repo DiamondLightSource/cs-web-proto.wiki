@@ -2,7 +2,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 
 # Larger work packages
 
-* Widget interface - Will Rogers
+* Widget interface - **Will Rogers**
   * Prop types at runtime
   * Default props
   * Widget registration
@@ -13,19 +13,19 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Filesystem layout and file serving
   * Opening files in different screen locations
   * URL formats
-* Performance and benchmarking - Tim Guite
+* Performance and benchmarking - **Tim Guite**
   * Coniql
   * Websocket performannce, including arrays
   * Benchmarking suite
   * JS code
-* Plotting (2D and 3D) - Bryan Tester
+* Plotting (2D and 3D) - **Bryan Tester**
   * Server-side plotting
   * Nivo charts, plotly
   * How does Jupyter do plotting?
 * Understand Z-ordering and click pass-through
   * EDM click pass through widgets to those beneath. Is this useful? How easy would it be?
 * Themes, styles and classes
-* JavaScript VTypes and handling EPICS7
+* JavaScript VTypes and handling EPICS7 - **Will Rogers**
   * Use Coniql's `tartiflette` branch
   * Do we need to handle arbitrary structures?
 * Load EDM files directly
