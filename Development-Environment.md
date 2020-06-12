@@ -111,7 +111,7 @@ Here are the extensions we have installed in our VSCode installations:
 
 # Windows Subsystem for Linux (WSL)
 
-This is fairly straightforward once you have WSL installed.
+This is fairly straightforward once you have WSL installed. Install components such as Git and npm as you would on the Linux distribution that you are using.
 
 [This documentation](https://code.visualstudio.com/docs/remote/wsl) explains how to use VS Code.
 
