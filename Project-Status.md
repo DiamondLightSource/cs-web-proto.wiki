@@ -42,6 +42,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
   * _React Automation Studio_
 * Javascript build system
 * Documentation
+* Code review from front-end experts
 
 # Medium-sized tasks
 
