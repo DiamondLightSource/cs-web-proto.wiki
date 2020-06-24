@@ -32,6 +32,8 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Databrowser
   * This depends on plotting capability
 * GDA UIs
+* Integrating with other webapps
+  * Synchweb
 * Launching other applications from the web UI
 * Packaging as an Electron app
 * Editor
