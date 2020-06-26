@@ -61,6 +61,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 
 # Fixes
 
+* **Document how to run a soft IOC, Coniql and cs-web-proto**
 * **Load different CS-Studio screens and assess how well they work**
 * **Try to create a beamline synoptic more closely**
   * This might suggest new widgets or capabilities to add
