@@ -40,6 +40,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Formula functions as in Phoebus
 * **Review existing projects**
   * _React Automation Studio_
+  * https://github.com/paulscherrerinstitute/wica-http
 * Javascript build system
 * Documentation
 * Code review from front-end experts
