@@ -1,5 +1,9 @@
 There are a variety of existing applications of varying similarity to cs-web-proto.
 
+### Puddysticks
+
+[Puddysticks](https://github.com/JeffersonLab/puddysticks) is a new user interface built using Svelte. It has a drag-and-drop editor. It is a successor WEDM (below) and uses the same server epics2web.
+
 ### React Automation Studio
 
 [React Automation Studio](https://github.com/wduckitt/React-Automation-Studio) is developed by wduckitt at a lab in South Africa. It has some fairly advanced features, but the server code is pretty basic Python and the JavaScript code is a bit untidy.
