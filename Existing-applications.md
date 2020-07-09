@@ -2,7 +2,7 @@ There are a variety of existing applications of varying similarity to cs-web-pro
 
 ### Puddysticks
 
-[Puddysticks](https://github.com/JeffersonLab/puddysticks) is a new user interface built using Svelte. It has a drag-and-drop editor. It is a successor WEDM (below) and uses the same server epics2web.
+[Puddysticks](https://github.com/JeffersonLab/puddysticks) is a new user interface built using Svelte. It has a drag-and-drop editor. It is a successor WEDM (below) and uses the same server epics2web. [Here's](http://icalepcs2019.vrws.de/papers/wempr008.pdf) an ICALEPCS paper describing it.
 
 ### React Automation Studio
 
