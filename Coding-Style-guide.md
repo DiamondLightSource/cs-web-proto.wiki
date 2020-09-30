@@ -6,7 +6,7 @@ In terms of function documentation, where possible use JSDoc conventions e.g.
 ```javascript
 /**
  * Description
- * @param nameOfParam Description of param1
+ * @param nameOfParam Description of param
  * @returns Description of return value
  * @example Optional examples to better explain use case
  */
