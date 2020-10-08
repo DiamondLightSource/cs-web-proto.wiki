@@ -4,17 +4,18 @@ Coniql ([Github](https://github.com/dls-controls/coniql)) is a prototype server 
 
 * Clone the `coniql` repo from the Github link above
 * Run `pipenv install`
-* Run `pipenv run python -m coniql.server`
+* Run `pipenv run python -m coniql`  
+
+**Note: you may have to specify a version of python to use depending on your setup, 3.7 or above is required (pipenv run python3.7 -m coniql)** 
 
 This will provide `sim://` PVs only. To enable PVAccess PVs:
 
 * set the `EPICS7_BASE` environment variable to the directory of an EPICS7 build
 * `pipenv install p4p`
 
-Now with `pipenv run python -m coniql.server` you should also see data from PVAccess PVs.
+Now with `pipenv run python -m coniql` you should also see data from PVAccess PVs.
 
 ## Load the ConiqlPlugin inside cs-web-proto
 
-* copy `src/settings.ts.template` to `src/settings.ts`
-* edit `src/settings.ts` to set the correct URL
+* Uncomment the REACT_APP_CONIQL_SOCKET line in .env and set it to the correct port
 
