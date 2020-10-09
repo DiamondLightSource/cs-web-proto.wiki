@@ -14,6 +14,7 @@ There are a set of available widgets to be used as building blocks in the direct
 | [Image](#image)                        | 
 | [Input](#input)                        |
 | [Label](#label)                        |
+| [LED](#led)                            |
 | [MenuButton](#menubutton)              |
 | [MenuMux](#menumux)                    |
 | [ProgressBar](#progressbar)            |
@@ -425,7 +426,62 @@ A div containing the label as text
 
 **border**: Border (optional)
 
-> Type of border around the label
+> Type of border around the label  
+
+---
+
+# LED
+
+## led : LED  
+
+A LED that can use inbuilt alarm levels on a PV or a user defined rule to define the color of the LED. The LED changes colour based on a user rule (if defined and if useRule is set to true), or else uses the alarm tied to the PV.
+
+### Notes  
+
+When defining a user rule for colouring the LED there are three presets to choose from. A red button (representing a major error), a yellow button (representing a minor error), and a green button (representing everything is good). There can commonly be several rules, and an example is:  
+
+```javascript
+
+          "rules": [
+            {
+              "name": "limits",
+              "prop": "rule",
+              "outExp": false,
+              "pvs": [
+                {
+                  "pvName": "sim://sine",
+                  "trigger": true
+                }
+              ],
+              "expressions": [
+                {
+                  "boolExp": "pv0 > 0.6",
+                  "value": "major"
+                },
+                {
+                  "boolExp": "pv0 < -0.5",
+                  "value": "minor"
+                }
+              ]
+            }
+          ]
+
+```
+Most of the variables are not important to the user, all that needs to be defined is the pvName to monitor, and a series of "boolExp" and "value" properties that define what to return when the expressions is true. These rules are prioritised top to bottom, and if none of the rules return anything then the LED will be set to green. These rules are therefore rules to determine if the value has errored in some way.  
+
+### Parameters
+
+**scale**: Float (optional: default 1.0)  
+
+> Scaling of the LED with respect to it's default parameter  
+
+**useRule**: Boolean (optional: default false)  
+
+> Whether to use a user defined rule to define the color of the LED
+
+**tooltip**: String (optional: default "")  
+
+> What text to display when the user middle clicks on the LED, this should be defined in the JSON file, and can use macros to display pv values and names e.g. ```"tooltip": "Green = no alarm\n${pvName}\n${pvValue}",```
 
 ---
 
