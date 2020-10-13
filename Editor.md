@@ -1,5 +1,7 @@
 Developing a screen editor is out of scope for the current project. We should however keep the possibility in mind, as it is likely to be required at some point if the project continues.
 
+Drag and drop editors for HTML do exist, the most capable of which appears to be grapesjs. However, I haven't found one that also handles absolute positioning. We might like two modes, one for relative and one for absolute positioning.
+
 ### Ideas
 
 * A way of editing properties with a live preview
