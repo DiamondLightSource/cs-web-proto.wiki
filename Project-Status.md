@@ -58,13 +58,13 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
   * allow complex parsers to create multiple props
   * allow widgets to provide their own custom parsers
   * forbid unrecognised fields (at least in json files)
-* Investigate [React Testing Library](https://github.com/testing-library/react-testing-library)
+* ~Investigate [React Testing Library](https://github.com/testing-library/react-testing-library)~ - Will Rogers
 
 # Fixes
 
 * **Document how to run a soft IOC, Coniql and cs-web-proto**
-* **Load different CS-Studio screens and assess how well they work**
-* **Try to create a beamline synoptic more closely**
+* **Load different CS-Studio screens and assess how well they work** - George Sheppard
+* **Try to create a beamline synoptic more closely** - George Sheppard
   * This might suggest new widgets or capabilities to add
 * **Add widgets for all the graphical elements that Phoebus has**
   * See https://github.com/dls-controls/cs-web-proto/issues/74
