@@ -2,7 +2,7 @@ If a widget has an associated PV, you may want to configure it to be alarm-sensi
 
 ### Proposal
 
-* define CSS custom properties for any theme colours, including **disconnected**, **minor alarm**, major alarm**, **invalid**
+* define CSS custom properties for any theme colours, including **disconnected**, **minor alarm**, **major alarm**, **invalid**
 * if a widget is disconnected, replace its border with 2px dotted **disconnected**
 * have one `alarmSensitive` property and allow the creator to define how the widget reacts to that, using the following mechanism:
   * give string values to the `AlarmQuality` enum (e.g. `valid`, `alarm`)
