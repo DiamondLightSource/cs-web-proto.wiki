@@ -25,7 +25,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Understand Z-ordering and click pass-through
   * EDM click pass through widgets to those beneath. Is this useful? How easy would it be?
 * Themes, styles and classes
-* JavaScript VTypes and handling EPICS7 - **Will Rogers**
+* ~JavaScript VTypes and handling EPICS7~ - **Will Rogers**
   * Use Coniql's `tartiflette` branch
   * Do we need to handle arbitrary structures?
 * Load EDM files directly
