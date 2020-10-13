@@ -11,7 +11,7 @@ If a widget has an associated PV, you may want to configure it to be alarm-sensi
 * parse specific properties in `.opi` files (e.g. `foreColorAlarmSensitive`) as additional rules, so that it is possible to be backward-compatible
 
 
-### BOY
+### BOY behaviour
 
 Colors for **minor alarm**, **major alarm**, **invalid **and **disconnected** are configured in `colors.def`.
 
