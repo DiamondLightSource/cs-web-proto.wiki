@@ -3,7 +3,7 @@ If a widget has an associated PV, you may want to configure it to be alarm-sensi
 ### Proposal
 
 * define CSS variables for the required colours
-* if a widget is disconnected, replace its border with 2px dotted <disconnected-color>
+* if a widget is disconnected, replace its border with 2px dotted *disconnected-color*
 * have one `alarmSensitive` property and allow the creator to define what happens
   * give string values to the `AlarmQuality` enum (e.g. `valid`, `alarm`)
   * use classes with these names in the `.module.css` file for each widget to define the appearance (e.g. `.alarm`)
