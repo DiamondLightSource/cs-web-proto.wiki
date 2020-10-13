@@ -1,4 +1,4 @@
-See https://github.com/dls-controls/cs-web-proto/issues/37.
+See also [[Alarm sensitivity]] and [this issue](https://github.com/dls-controls/cs-web-proto/issues/37).
 
 EPICS UI definitions tend to mix style and content: e.g. colour, position and PV name are all properties of a widget.
 
