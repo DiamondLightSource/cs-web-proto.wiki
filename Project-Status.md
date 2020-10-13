@@ -22,6 +22,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
   * Server-side plotting
   * Nivo charts, plotly
   * How does Jupyter do plotting?
+* Use widget library e.g. Material, Ant Design, Semantic UI
 * Understand Z-ordering and click pass-through
   * EDM click pass through widgets to those beneath. Is this useful? How easy would it be?
 * Themes, styles and classes
