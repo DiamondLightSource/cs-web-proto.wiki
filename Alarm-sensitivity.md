@@ -2,18 +2,18 @@ If a widget has an associated PV, you may want to configure it to be alarm-sensi
 
 ### Proposal
 
-* define CSS variables for the required colours
-* if a widget is disconnected, replace its border with 2px dotted *disconnected-color*
-* have one `alarmSensitive` property and allow the creator to define what happens
+* define CSS custom properties for any theme colours, including **disconnected**, **minor alarm**, major alarm**, **invalid**
+* if a widget is disconnected, replace its border with 2px dotted **disconnected**
+* have one `alarmSensitive` property and allow the creator to define how the widget reacts to that, using the following mechanism:
   * give string values to the `AlarmQuality` enum (e.g. `valid`, `alarm`)
   * use classes with these names in the `.module.css` file for each widget to define the appearance (e.g. `.alarm`)
-  * if `alarmSensitive` is true for a widget, add the relevant alarm quality as a class to the appropriate element (e.g. `<div class="readback alarm">`)
+  * if `alarmSensitive` is true for a widget, add the relevant alarm quality as a class to the appropriate element (e.g. ``<div class=`readback ${alarmQuality}`>``)
 * parse specific properties in `.opi` files (e.g. `foreColorAlarmSensitive`) as additional rules, so that it is possible to be backward-compatible
 
 
 ### BOY
 
-Colors for **minor alarm**, **major alarm**, **invalid **and **disconnected **are configured in `colors.def`.
+Colors for **minor alarm**, **major alarm**, **invalid **and **disconnected** are configured in `colors.def`.
 
 Widgets with PVs typically have the following boolean properties, triggered if the alarm state is not 'valid':
 
