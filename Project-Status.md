@@ -11,8 +11,8 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Positioning and layouts
   * Which of the possibilities of CSS positioning should be available?
 * Filesystem layout and file serving
-  * Opening files in different screen locations
   * URL formats
+* ~Opening files in different screen locations~
 * Performance and benchmarking - **Tim Guite**
   * Coniql
   * Websocket performannce, including arrays
