@@ -81,4 +81,4 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * "Manifest: Line: 1, column: 1, Syntax error." in the console
 * Close drawer widget when an item is selected
 * The dynamic page widget adds a border at the top where the close button sits. Could this be removed?
-* If you have two tabs open with the same name and close one, both tabs close (dynamic tabs widget).
+* ~If you have two tabs open with the same name and close one, both tabs close (dynamic tabs widget).~
