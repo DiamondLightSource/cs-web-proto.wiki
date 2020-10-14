@@ -434,18 +434,18 @@ A div containing the label as text
 
 ## led : LED  
 
-A LED that can use inbuilt alarm levels on a PV or a user defined rule to define the color of the LED. The LED changes colour based on a user rule (if defined and if useRule is set to true), or else uses the alarm tied to the PV.
+A LED that can use inbuilt alarm levels on a PV or a user defined rule to define the color of the LED. The LED changes colour based on a user rule (if defined), or else uses the alarm tied to the PV (if alarmSensitive is true). User rules take priority over PV alarms.
 
 ### Notes  
 
-When defining a user rule for colouring the LED there are three presets to choose from. A red button (representing a major error), a yellow button (representing a minor error), and a green button (representing everything is good). There can commonly be several rules, and an example is:  
+When defining a user rule for colouring the LED any colour can be returned, in the form of a hexcode or string name. There can commonly be several rules, and an example is:  
 
 ```javascript
 
           "rules": [
             {
               "name": "limits",
-              "prop": "rule",
+              "prop": "userColor",
               "outExp": false,
               "pvs": [
                 {
@@ -456,11 +456,11 @@ When defining a user rule for colouring the LED there are three presets to choos
               "expressions": [
                 {
                   "boolExp": "pv0 > 0.6",
-                  "value": "major"
+                  "value": "blue"
                 },
                 {
                   "boolExp": "pv0 < -0.5",
-                  "value": "minor"
+                  "value": "#ff00ff"
                 }
               ]
             }
@@ -471,17 +471,13 @@ Most of the variables are not important to the user, all that needs to be define
 
 ### Parameters
 
-**scale**: Float (optional: default 1.0)  
+**width**: Float (optional: default 16)  
 
-> Scaling of the LED with respect to it's default parameter  
+> Diameter of the LED in pixels  
 
-**useRule**: Boolean (optional: default false)  
+**alarmSensitive**: Boolean (optional: default false)  
 
-> Whether to use a user defined rule to define the color of the LED
-
-**tooltip**: String (optional: default "")  
-
-> What text to display when the user middle clicks on the LED, this should be defined in the JSON file, and can use macros to display pv values and names e.g. ```"tooltip": "Green = no alarm\n${pvName}\n${pvValue}",```
+> Whether to use alarm levels on the PV to change the colour (no user rules can be defined for this to work)
 
 ---
 
