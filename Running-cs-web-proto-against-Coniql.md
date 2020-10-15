@@ -8,7 +8,7 @@ Coniql ([Github](https://github.com/dls-controls/coniql)) is a prototype server 
 
 **Note: you may have to specify a version of python to use depending on your setup, 3.7 or above is required (pipenv run python3.7 -m coniql)** 
 
-This will provide `sim://` PVs only. To enable PVAccess PVs:
+This will provide `ssim://` PVs only. To enable PVAccess PVs:
 
 * set the `EPICS7_BASE` environment variable to the directory of an EPICS7 build
 * `pipenv install p4p`
