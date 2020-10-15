@@ -17,5 +17,5 @@ Now with `pipenv run python -m coniql` you should also see data from PVAccess PV
 
 ## Load the ConiqlPlugin inside cs-web-proto
 
-* Uncomment the REACT_APP_CONIQL_SOCKET line in .env and set it to the correct port
+* Uncomment the `REACT_APP_CONIQL_SOCKET` line in the `.env` file and set it to the correct port
 
