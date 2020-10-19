@@ -17,5 +17,13 @@ Now with `pipenv run python -m coniql` you should also see data from PVAccess PV
 
 ## Load the ConiqlPlugin inside cs-web-proto
 
-* Uncomment the `REACT_APP_CONIQL_SOCKET` line in the `.env` file and set it to the correct port
+* Uncomment the `REACT_APP_CONIQL_SOCKET` line in the `.env` file and set it to the correct port  
+
+### Using nomachine  
+
+Nomachine can be used to run coniql, and these PVs can be accessed if the VPN is configured correctly. If using SShuttle for the VPN confirm that the nomachine instance is not being run on an address not routed via the sshuttle tunnel.  
+
+The address to add as `REACT_APP_CONIQL_SOCKET` can be found from the nomachine address, and the port coniql runs on. A server name for a nomachine instance could be `cs03r-sc-serv-32.diamond.ac.uk`, and the port is commonly `8080`. This should therefore be set in the `.env` file.  
+
+`REACT_APP_CONIQL_SOCKET=cs03r-sc-serv-32.diamond.ac.uk:8080`
 
