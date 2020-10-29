@@ -17,6 +17,7 @@ There are a set of available widgets to be used as building blocks in the direct
 | [LED](#led)                            |
 | [MenuButton](#menubutton)              |
 | [MenuMux](#menumux)                    |
+| [Polyline](#polyline)                  |
 | [ProgressBar](#progressbar)            |
 | [Readback](#readback)                  |
 | [Shape](#shape)                        |
@@ -530,7 +531,39 @@ Effectively a menu button but without the user input aspect, just displays the i
 
 **selected**: String (required)
 
-> The initially selected value
+> The initially selected value  
+
+# Polyline  
+
+## polyline: Polyline  
+
+A rectangular object commonly used to represent the beamline.  
+
+### Parameters  
+
+**width**: Float (required)  
+
+> The width of the polyline  
+
+**lineWidth**: Float (required)  
+
+> The width of the line, could also be called the height  
+
+**backgroundColor**: Color (optional)  
+
+> The fill color for the polyline  
+
+**visible**: Boolean (optional: default true)  
+
+> Whether to display the polyline or not  
+
+**transparent**: Boolean (optional: default false)  
+
+> Whether the polyline is transparent or not, effectively the same as visible but left for compatibility with CS-Studio  
+
+**rotationAngle**: Float (optional: default 0)  
+
+> The rotation angle in degrees around the centre point of the polyline  
 
 ---
 
