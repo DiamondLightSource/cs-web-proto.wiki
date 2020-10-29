@@ -22,6 +22,7 @@ There are a set of available widgets to be used as building blocks in the direct
 | [Shape](#shape)                        |
 | [SlideControl](#slidecontrol)          |
 | [Slideshow](#slideshow)                |
+| [Symbol](#symbol)                      |
 | [Tabs](#tabs)                          |
 
 Feel free to add extra documentation, this page is in no way complete.
@@ -710,7 +711,76 @@ A container with objects placed inside, can choose to go to the next object or t
 
 **backgroundColor**: Color (optional)
 
-> The background color of the container
+> The background color of the container  
+  
+---
+
+# Symbol
+## symbol : Symbol
+
+A component that combines an image with an optional label, replaces the CS-Studio MultistateMonitorWidget  
+
+### Parameters
+
+**src**: string (required)  
+
+> The path to the image file, with respect to the public directory  
+
+**alt**: string (optional: default "")
+
+> The alternative text for the image  
+
+**backgroundColor**: Color (optional: default white)
+
+> The background color for the label below the image, the background for the image is set to transparent.  
+
+**showLabel**: Boolean (required)  
+
+> Whether to place a label below the image or not, effectively just an image component when this property is set to false  
+
+**width**: float (optional)
+
+> The width of the image in pixels  
+
+**height**: float (optional)
+
+> The height of the image in pixels
+
+**border**: Border (optional)
+
+> Foreground color of the readback
+
+**backgroundColor**: Color (optional)
+
+> Background color of the readback
+
+**border**: Border (optional)
+
+> The border type for the label part of the component  
+
+**value**: float (optional)
+
+> The PV value that is displayed as a string in the label of the component  
+
+**rotation**: float (optional: default 0)  
+
+> The rotation angle in degrees for the image  
+
+**flipHorizontal**: boolean (optional: default false)  
+
+> Whether the image should be flipped horizontally  
+
+**flipVertical**: boolean (optional: default false)  
+
+> Whether the image should be flipped vertically  
+
+**visible**: boolean (optional: default true)  
+
+> Whether the component should be visible or not  
+
+**stretchToFit**: boolean (optional: default false)  
+
+> Whether the image should stretch to the width and height inputs  
 
 ---
 
