@@ -1,31 +1,6 @@
 There are a set of available widgets to be used as building blocks in the directory **src/ui/widgets**. The table below names the available widgets and the properties available on each are linked in.
 
-| Widget                                   |
-| -----------------------------------------|
-| [Action Button](#actionbutton)           |
-| [Checkbox](#checkbox)                    |
-| [Display](#display)                      |
-| [Drawer](#drawer)                        |
-| [Drop Down](#dropdown)                   |
-| [Dynamic Page](#dynamicpage)             |
-| [Embedded Display](#embeddeddisplay)     |
-| [Flex Container](#flexcontainer)         |
-| [Group Box](#groupbox)                   |
-| [Grouping Container](#groupingcontainer) | 
-| [Image](#image)                          | 
-| [Input](#input)                          |
-| [Label](#label)                          |
-| [LED](#led)                              |
-| [MenuButton](#menubutton)                |
-| [MenuMux](#menumux)                      |
-| [Polyline](#polyline)                    |
-| [ProgressBar](#progressbar)              |
-| [Readback](#readback)                    |
-| [Shape](#shape)                          |
-| [SlideControl](#slidecontrol)            |
-| [Slideshow](#slideshow)                  |
-| [Symbol](#symbol)                        |
-| [Tabs](#tabs)                            |
+[Action Button](#actionbutton) - [Checkbox](#checkbox) - [Display](#display) - [Drawer](#drawer) - [Drop Down](#dropdown) - [Dynamic Page](#dynamicpage) - [Embedded Display](#embeddeddisplay) - [Flex Container](#flexcontainer) - [Group Box](#groupbox) - [Grouping Container](#groupingcontainer) - [Image](#image) - [Input](#input) - [Label](#label) - [LED](#led) - [Line](#line) - [MenuButton](#menubutton) - [MenuMux](#menumux) - [ProgressBar](#progressbar) - [Readback](#readback) - [Shape](#shape) - [SlideControl](#slidecontrol) - [Slideshow](#slideshow) - [Symbol](#symbol) - [Tabs](#tabs) 
 
 Feel free to add extra documentation, this page is in no way complete.
 
@@ -556,9 +531,9 @@ Effectively a menu button but without the user input aspect, just displays the i
 
 > The initially selected value  
 
-# Polyline  
+# Line  
 
-## polyline: Polyline  
+## line: Line  
 
 A rectangular object commonly used to represent the beamline.  
 
@@ -566,7 +541,7 @@ A rectangular object commonly used to represent the beamline.
 
 **width**: Float (required)  
 
-> The width of the polyline  
+> The width of the line  
 
 **lineWidth**: Float (required)  
 
@@ -574,19 +549,19 @@ A rectangular object commonly used to represent the beamline.
 
 **backgroundColor**: Color (optional)  
 
-> The fill color for the polyline  
+> The fill color for the line  
 
 **visible**: Boolean (optional: default true)  
 
-> Whether to display the polyline or not  
+> Whether to display the line or not  
 
 **transparent**: Boolean (optional: default false)  
 
-> Whether the polyline is transparent or not, effectively the same as visible but left for compatibility with CS-Studio  
+> Whether the line is transparent or not, effectively the same as visible but left for compatibility with CS-Studio  
 
 **rotationAngle**: Float (optional: default 0)  
 
-> The rotation angle in degrees around the centre point of the polyline  
+> The rotation angle in degrees around the centre point of the line  
 
 ---
 
