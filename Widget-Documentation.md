@@ -1,30 +1,31 @@
 There are a set of available widgets to be used as building blocks in the directory **src/ui/widgets**. The table below names the available widgets and the properties available on each are linked in.
 
-| Widget                                 |
-| -------------------------------------- |
-| [Action Button](#actionbutton)        |
-| [Display](#display)                    |
-| [Drawer](#drawer)                      |
-| [Drop Down](#dropdown)                |
-| [Dynamic Page](#dynamicpage)          |
-| [Embedded Display](#embeddeddisplay)  |
-| [Flex Container](#flexcontainer)      |
-| [Group Box](#groupbox)                |
+| Widget                                   |
+| -----------------------------------------|
+| [Action Button](#actionbutton)           |
+| [Checkbox](#checkbox)                    |
+| [Display](#display)                      |
+| [Drawer](#drawer)                        |
+| [Drop Down](#dropdown)                   |
+| [Dynamic Page](#dynamicpage)             |
+| [Embedded Display](#embeddeddisplay)     |
+| [Flex Container](#flexcontainer)         |
+| [Group Box](#groupbox)                   |
 | [Grouping Container](#groupingcontainer) | 
-| [Image](#image)                        | 
-| [Input](#input)                        |
-| [Label](#label)                        |
-| [LED](#led)                            |
-| [MenuButton](#menubutton)              |
-| [MenuMux](#menumux)                    |
-| [Polyline](#polyline)                  |
-| [ProgressBar](#progressbar)            |
-| [Readback](#readback)                  |
-| [Shape](#shape)                        |
-| [SlideControl](#slidecontrol)          |
-| [Slideshow](#slideshow)                |
-| [Symbol](#symbol)                      |
-| [Tabs](#tabs)                          |
+| [Image](#image)                          | 
+| [Input](#input)                          |
+| [Label](#label)                          |
+| [LED](#led)                              |
+| [MenuButton](#menubutton)                |
+| [MenuMux](#menumux)                      |
+| [Polyline](#polyline)                    |
+| [ProgressBar](#progressbar)              |
+| [Readback](#readback)                    |
+| [Shape](#shape)                          |
+| [SlideControl](#slidecontrol)            |
+| [Slideshow](#slideshow)                  |
+| [Symbol](#symbol)                        |
+| [Tabs](#tabs)                            |
 
 Feel free to add extra documentation, this page is in no way complete.
 
@@ -84,7 +85,29 @@ The action button component is a basic customisable button
 
 **actions**: WidgetActions (optional)
 
-> The actions object used in the redux reducer, if not passed the onClick function will execute nothing.
+> The actions object used in the redux reducer, if not passed the onClick function will execute nothing.  
+
+---  
+
+# Checkbox  
+
+## checkbox: Checkbox  
+
+A checkable box (not currently tied to any output)
+
+### Parameters  
+
+**label**: String (optional: default "")  
+
+> The text to display on the right of the checkbox  
+
+**width**: Float (optional: default 10)  
+
+> The width of the checkbox in pixels  
+
+**height**: Float (optional: default 10)  
+
+> The height of the checkbox in pixels
 
 ---
 
