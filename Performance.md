@@ -123,6 +123,13 @@ For small numbers of PVs, this overhead is not particularly significant, but as 
 Throttling reduced the time taken to render 1000 PVs from 3687 ms to 508 ms.
 Essentially this is still and **O(n)** operation, but **n** is now the time taken to render a single widget, rather than the time taken to diff the entire tree plus draw it on the screen.
 
+## Separating the parts of a widget that update 
+
+See [this pull request](https://github.com/dls-controls/cs-web-proto/pull/143).
+
+Calculating widget props is quite expensive. An initial implementation recalculated all props each time a PV value changed; separating `ConnectingComponent` meant that only the props that needed access to the PV value were recalculated, improving performance significantly.
+
+
 # Summary
 
 Be careful when passing objects, arrays and functions as props!
