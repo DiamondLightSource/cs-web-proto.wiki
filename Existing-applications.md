@@ -14,7 +14,7 @@ There are a variety of existing applications of varying similarity to cs-web-pro
 
 ### WebJive
 
-[WebJive](https://webjive.readthedocs.io/en/latest/index.html) is a web UI for Tango. It is used at Max-IV and SKA. Some notes specifically for the SKA implementation are [here](https://ska-telescope-ska-engineering-ui-compose-utils.readthedocs.io/en/latest/index.html].
+[WebJive](https://webjive.readthedocs.io/en/latest/index.html) is a web UI for Tango. It is used at Max-IV and SKA. Some notes specifically for the SKA implementation are [here](https://ska-telescope-ska-engineering-ui-compose-utils.readthedocs.io/en/latest/index.html).
 
 ### Fermilab
 
@@ -23,3 +23,7 @@ A developer from Fermilab gave a presentation at ICALEPCS 2019 (code WEDPR04) di
 ### WEDM
 
 Web EDM is a way of rendering EDM screens directly on the web. It doesn't support writing PVs and isn't necessarily very easy to generalise.
+
+###Wica-HTTP
+
+This is PSI's web-based EPICS interface. It uses server-sent events (SSE) rather than websockets, which have generally superseded them. It is on Github [here](https://github.com/paulscherrerinstitute/wica-http).
