@@ -3,6 +3,13 @@ This page is for discussing performance considerations. See also:
 * [[Performance with the Backend]]
 * [[Performance Check with Profiler]]
 
+# Summary
+
+The target update rate is 10 Hz, an allocation of 100ms per update.
+
+* If we render about 100 simple readbacks, it takes about 100 ms for the render to complete.
+* If we send a waveform of about 100,000 points over a GraphQL subscription, we can maintain a rate of 10 Hz. It becomes more difficult at 1,000,000 points.
+
 # What is fast enough?
 
 If cs-web-proto is as fast as pre-existing java-based tools then it can replace these tools. It is generally accepted that control system screens are not required to update faster than 10 Hz.
