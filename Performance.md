@@ -9,6 +9,9 @@ The target update rate is 10 Hz, an allocation of 100ms per update.
 
 * If we render about 100 simple readbacks, it takes about 100 ms for the render to complete.
 * If we send a waveform of about 100,000 points over a GraphQL subscription, we can maintain a rate of 10 Hz. It becomes more difficult at 1,000,000 points.
+** Note: the maximum number of pixels that you might render on a screen is about a million. If we are plotting a million points at 10 Hz then we are almost certainly being inefficient.
+** Note: a million points at 10 Hz might be 80 MB/s, not a realistic amount of data to manage anyway
+* Pages are currently loading at a comparable rate to CS-Studio, but without the start-up overhead from CS-Studio.
 
 # What is fast enough?
 
