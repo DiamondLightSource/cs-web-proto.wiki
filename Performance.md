@@ -31,7 +31,7 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 
 How fast do we need to get data into the browser over GraphQL? I suggest 5000x float PVs at 10Hz and 50x 100000 element float waveforms at 10Hz.
 
-See also [[Performance with the Backend]], which suggests that we can transfer arrays of 1e5 elements at 10 Hz, but that 1e6 elements is more of a challenge.
+See also [[Performance with Coniql]], which suggests that we can transfer arrays of 1e5 elements at 10 Hz, but that 1e6 elements is more of a challenge.
 
 ### Page loading
 
