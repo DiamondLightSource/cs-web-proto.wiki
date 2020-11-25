@@ -24,7 +24,7 @@ If cs-web-proto is as fast as pre-existing java-based tools then it can replace 
 
 ### Plots
 
-* The Diagnostics summary screen has a 2D plot of a PV with 786432 elements updating at 5 Hz
+* The Diagnostics summary screen has a 2D plot of a PV with 786432 DBR_CHAR elements updating at 5 Hz
 * For PVs with more than 1e6 elements we expect to encode in a video stream
 
 ### Data throughput
