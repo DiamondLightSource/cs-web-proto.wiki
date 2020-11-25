@@ -1,6 +1,6 @@
 This page is for discussing performance considerations. See also:
 
-* [[Performance with the Backend]]
+* [[Performance with Coniql]]
 * [[Performance Check with Profiler]]
 * [[Performance improvements]]
 
