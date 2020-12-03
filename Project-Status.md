@@ -69,7 +69,7 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
   * This might suggest new widgets or capabilities to add
 * **Add widgets for all the graphical elements that Phoebus has**
   * See https://github.com/dls-controls/cs-web-proto/issues/74
-* **Handle unrecognised protocol (`xyz://`) better**
+* ~Handle unrecognised protocol (`xyz://`) better~
   * This is easy to reproduce but will end up exploring how [[Redux]] works in the app
 * **Make demo PVs update less quickly**
   * This is easy to reproduce but will end up exploring how [[Redux]] works in the app
