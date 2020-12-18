@@ -21,6 +21,9 @@ Some tasks that might be good for new starters are highlighted in bold. If you p
 * Plotting (2D and 3D) - **Bryan Tester**
   * Server-side plotting
   * Nivo charts, plotly
+  * Recharts
+  * [uplot](https://github.com/leeoniya/uPlot)
+  * [visx/curves](https://airbnb.io/visx/curves)
   * How does Jupyter do plotting?
 * Use widget library e.g. Material, Ant Design, Semantic UI
 * Understand Z-ordering and click pass-through
