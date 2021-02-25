@@ -166,14 +166,13 @@ $ hostname
 mypc.diamond.ac.uk
 ```
 
-Then, using the template in `settings.ts.template`, create a new `baseUrl` value in `settings.ts`, and add an appropriate port.
-You may have to include the `http://` prefix:
+Then edit `.env` and add an appropriate port. You may have to include the `http://` prefix:
 
-```typescript
-export const baseUrl = "http://mypc.diamond.ac.uk:3000";
+```
+REACT_APP_BASE_URL=http://mypc.diamond.ac.uk:3000
 ```
 
-Now when you run up your app, it will not be available through `localhost` as by default, instead go to *http://mypc.diamond.ac.uk:3000* to find your application.
+Now when you restart your app, it will not be available through `localhost` as by default, instead go to *http://mypc.diamond.ac.uk:3000* to find your application.
 The good news is that other people can do this from their machines, phones, tablets, smartwatches, other web-enabled thing, and see your awesome app!
 
 ## Coniql
