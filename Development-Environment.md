@@ -145,7 +145,7 @@ npm test -- --watchAll=false --coverage
 
 # Simulating a control system
 
-For local testing, it can be convenient to [[simulate a control system| Simulating a control system]].
+For local testing, it is convenient to have simulated PVs. See [[Simulating a control system]].
 
 # Connecting to EPICS using Coniql
 
