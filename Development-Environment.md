@@ -147,7 +147,13 @@ npm test -- --watchAll=false --coverage
 
 For local testing, it can be convenient to [[simulate a control system| Simulating a control system]].
 
-# Remote Access
+# Connecting to EPICS using Coniql
+
+To read and write EPICS PVs, you need a server that can communicate using channel access and / or PVAccess. We use [Coniql](https://github.com/dls-controls/coniql).
+
+See https://github.com/dls-controls/cs-web-proto/wiki/Running-cs-web-proto-against-Coniql for instructions on how to set up Coniql.
+
+# Allowing Remote Access
 
 Having made some awesome changes to the app, it is quite likely you want to show them to other people!
 Unfortunately, it's not quite as impressive when you say, "Oh you have to come over to MY computer, though".
@@ -173,10 +179,9 @@ The good news is that other people can do this from their machines, phones, tabl
 ## Coniql
 
 Just a note to say that it is perfectly valid to have your app server and coniql server running on two different machines!
-The `coniqlSocket` constant may *not* require the `http://` prefix.
-For example:
+The `coniqlSocket` constant does *not* require the `http://` prefix. An example in the `.env` file:
 
-```typescript
-export const baseUrl = "http://mypc.diamond.ac.uk:3000";
-export const coniqlSocket = "otherpc.diamond.ac.uk:8000"; 
+```
+REACT_APP_BASE_URL=http://mypc.diamond.ac.uk:3000
+REACT_APP_CONIQL_SOCKET=otherpc.diamond.ac.uk:8000 
 ```
