@@ -6,11 +6,13 @@ There are a variety of existing applications of varying similarity to cs-web-pro
 
 ### Puddysticks
 
-[Puddysticks](https://github.com/JeffersonLab/puddysticks) is a new user interface built using Svelte. It has a drag-and-drop editor. It is a successor WEDM (below) and uses the same server epics2web. [Here's](http://icalepcs2019.vrws.de/papers/wempr008.pdf) an ICALEPCS paper describing it.
+[Puddysticks](https://github.com/JeffersonLab/puddysticks) is a new user interface built using Svelte. It has a simple browser-based editor but only has a few widgets available. It is a successor of WEDM (below) and uses the same server epics2web. [Here's](http://icalepcs2019.vrws.de/papers/wempr008.pdf) an ICALEPCS paper describing it.
 
 ### React Automation Studio
 
 [React Automation Studio](https://github.com/wduckitt/React-Automation-Studio) is developed by wduckitt at a lab in South Africa. It has some fairly advanced features, but the server code is pretty basic Python and the JavaScript code is a bit untidy.
+
+_Update July 2021_: this is being used in production and has many useful features. However, the codebase remains fairly untidy and (for example) there are no tests, so I don't think it is something to rely upon as it is. It is something we could learn from.
 
 ### Display Builder Web Runtime
 
