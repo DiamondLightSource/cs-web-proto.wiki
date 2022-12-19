@@ -158,6 +158,12 @@ registerWidget(MyWidget, MyWidgetProps, "MyWidget");
 
 > **NOTE**: To finish registration of the widget, an export statement must be added to ui/index.tsx
 
+Finally, ensure you have exported your widget in src/ui/widgets/index.ts
+```
+export { MyWidget } from "./MyWidget/myWidget";
+```
+If your widget makes use of any props parsed from a file, there are additional steps that you need to follow defined in the "Loading different file formats" page. These involve specifying the props to parse, defining their simple and complex parsers and registering the type of .opi or .bob file widget that corresponds to the widget you have just created.
+
 ## CSS Classes
 
 If you want to add classes to your component, use [CSS modules](https://blog.pusher.com/css-modules-react/). This provides you with the capability to swap out CSS classes dynamically depending on the input.
@@ -193,7 +199,7 @@ PV components may use the following props to get information about the PV they a
 
 You may use any number of these props when defining your component. If you don't need any of them you might be better off with a standard Widget (see above).
 
-Import **PVComponent**, **PVWidget** and **PVWidgetPropType** in place of the normal widget imports then follow the instructions above as normal. If you are using an editor with auto-completion and TS integration you should be able to see all of the props available when you type `props.` and this should include your extra component props, the base component props and the PV component props listed just above.
+Import **PVComponent**, **PVWidget** and **PVWidgetPropType** in place of the normal widget imports then follow the instructions above as normal. If you are using an editor with auto-completion and TS integration you should be able to see all of the props available when you type `props.` and this should include your extra component props, the base component props and the PV component props listed just above. Ensure that, for any props that need to be parsed from a file, you have added in the parsers by following the steps in "Loading different file formats".
 
 A brief example of a PV Widget is given below, which is a LED that monitors the alarm
 level of a PV:
