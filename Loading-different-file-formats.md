@@ -26,9 +26,11 @@ The following mechanism is generic:
 
 ## Writing a parser
 
-All the file parsers are currently in `src/ui/widgets/EmbeddedDisplay`. `opiParser.ts` contains the `.opi` file parser.
+All the file parsers are currently in `src/ui/widgets/EmbeddedDisplay`. `opiParser.ts` contains the `.opi` file parser. 
 
-* define a function to parse the file e.g. `parseOpi`
+### Generic steps
+
+* define a function to parse the file e.g. parseOpi
 * parse the file into a tree of javascript objects such that each widget is an object and parent widgets have a property that contains an array of child widgets
 * provide a function that returns the target widget given the widget ID
 * provide an object containing 'simple' parsers
@@ -36,6 +38,55 @@ All the file parsers are currently in `src/ui/widgets/EmbeddedDisplay`. `opiPars
 * provide an array of 'patch functions'
 * call `parseWidget()` passing the parsed files and function objects
 * 'register' this file parser in `embeddedDisplay.ts`
+
+### Detailed steps
+
+To parse a property from a file, you can make use of existing parsing functions or create your own. If the properties are simple values such as boolean, color, number, string, position or font, then simply adding the properties to the **OPI_SIMPLE_PARSERS** dictionary and allocating the correct type of parser function will ensure this property is parsed and passed to your component
+
+```
+export const OPI_SIMPLE_PARSERS: ParserDict = {
+  text: ["text", opiParseString],
+  name: ["name", opiParseString],
+  textAlign: ["horizontal_alignment", opiParseHorizontalAlignment],
+  backgroundColor: ["background_color", opiParseColor],
+  ...
+}
+```
+The property names must be changed from snake case to camel case to follow convention. Some properties require more complex parsing; for these properties, you should:
+
+* Define a function to parse the property e.g. `opiParseAxes`. This should parse the value(s) you need from the props, and it should return an instance of a specified complex prop class.
+
+```
+function opiParseAxes(props: any): Axes {
+  const count = opiParseNumber(props.axis_count);
+  const axes: Axis[] = [];
+  // Parse all of the 'axis' properties
+  for (let i = 0; i < count; i++) {
+    const _axis = parseMultipleNamedProps("axis", props, i);
+    axes.push(_axis);
+  }
+  return new Axes(count, axes);
+}
+```
+
+* Create the class for your prop by adding a file to src/types. Then, append the new class to the GenericProp type list in src/types/props.ts. This allows the **OPI_COMPLEX_PARSERS** or **BOB_COMPLEX_PARSERS** dictionaries to return instances of your new class
+* Add your new complex parser into the **BOB/OPI_COMPLEX_PARSERS** dictionary.
+
+The final step is to writing a parser is to map the widget to the type. This ensures that whenever a widget of a given type e.g. label is encountered in a .opi or .bob file, the correct widget is created in cs-web-proto and corresponding props passed to it.
+
+```
+/**
+ * maps a widget typeId specified in an opi file to a corresponding registered
+ * widget name
+ */
+const OPI_WIDGET_MAPPING: { [key: string]: any } = {
+  "org.csstudio.opibuilder.Display": "display",
+  "org.csstudio.opibuilder.widgets.TextUpdate": "readback",
+  "org.csstudio.opibuilder.widgets.TextInput": "input",
+  "org.csstudio.opibuilder.widgets.Label": "label",
+  ...
+}
+```
 
 ## .opi files
 
